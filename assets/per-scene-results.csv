@@ -1,0 +1,889 @@
+task,dataset,condition,scene,sparse_training_views,method,run_status,psnr_db,ssim,lpips
+Sparse views,LLFF,,fern,3,Standard 3DGS,measured,14.16,0.353,0.465
+Sparse views,LLFF,,fern,3,DNGaussian,measured,20.95,0.674,0.268
+Sparse views,LLFF,,fern,3,FSGS,measured,16.29,0.445,0.433
+Sparse views,LLFF,,fern,3,CoR-GS,measured,16.71,0.470,0.392
+Sparse views,LLFF,,fern,3,DropGaussian,measured,17.73,0.496,0.369
+Sparse views,LLFF,,fern,3,Recovered inputs + standard 3DGS,measured,17.51,0.546,0.320
+Sparse views,LLFF,,fern,6,Standard 3DGS,measured,21.13,0.678,0.239
+Sparse views,LLFF,,fern,6,DNGaussian,measured,23.26,0.766,0.230
+Sparse views,LLFF,,fern,6,FSGS,measured,24.76,0.832,0.127
+Sparse views,LLFF,,fern,6,CoR-GS,measured,24.88,0.835,0.126
+Sparse views,LLFF,,fern,6,DropGaussian,measured,25.31,0.845,0.121
+Sparse views,LLFF,,fern,6,Recovered inputs + standard 3DGS,measured,21.56,0.732,0.194
+Sparse views,LLFF,,fern,9,Standard 3DGS,measured,23.07,0.771,0.177
+Sparse views,LLFF,,fern,9,DNGaussian,measured,23.96,0.788,0.216
+Sparse views,LLFF,,fern,9,FSGS,measured,26.24,0.875,0.102
+Sparse views,LLFF,,fern,9,CoR-GS,measured,26.12,0.875,0.095
+Sparse views,LLFF,,fern,9,DropGaussian,measured,26.18,0.877,0.101
+Sparse views,LLFF,,fern,9,Recovered inputs + standard 3DGS,measured,23.52,0.792,0.154
+Sparse views,LLFF,,room,3,Standard 3DGS,measured,12.04,0.383,0.569
+Sparse views,LLFF,,room,3,DNGaussian,measured,16.67,0.622,0.425
+Sparse views,LLFF,,room,3,FSGS,measured,18.68,0.669,0.337
+Sparse views,LLFF,,room,3,CoR-GS,measured,15.43,0.559,0.415
+Sparse views,LLFF,,room,3,DropGaussian,measured,17.56,0.650,0.340
+Sparse views,LLFF,,room,3,Recovered inputs + standard 3DGS,measured,18.48,0.723,0.277
+Sparse views,LLFF,,room,6,Standard 3DGS,measured,22.71,0.800,0.229
+Sparse views,LLFF,,room,6,DNGaussian,measured,25.66,0.885,0.185
+Sparse views,LLFF,,room,6,FSGS,measured,27.70,0.922,0.103
+Sparse views,LLFF,,room,6,CoR-GS,measured,28.80,0.934,0.085
+Sparse views,LLFF,,room,6,DropGaussian,measured,28.82,0.933,0.088
+Sparse views,LLFF,,room,6,Recovered inputs + standard 3DGS,measured,26.29,0.897,0.115
+Sparse views,LLFF,,room,9,Standard 3DGS,measured,22.11,0.801,0.245
+Sparse views,LLFF,,room,9,DNGaussian,measured,24.98,0.890,0.183
+Sparse views,LLFF,,room,9,FSGS,measured,28.60,0.938,0.092
+Sparse views,LLFF,,room,9,CoR-GS,measured,29.69,0.947,0.075
+Sparse views,LLFF,,room,9,DropGaussian,measured,29.28,0.943,0.079
+Sparse views,LLFF,,room,9,Recovered inputs + standard 3DGS,measured,25.75,0.907,0.115
+Sparse views,LLFF,,trex,3,Standard 3DGS,measured,12.21,0.383,0.468
+Sparse views,LLFF,,trex,3,DNGaussian,measured,19.39,0.689,0.276
+Sparse views,LLFF,,trex,3,FSGS,measured,19.79,0.720,0.222
+Sparse views,LLFF,,trex,3,CoR-GS,measured,19.35,0.711,0.197
+Sparse views,LLFF,,trex,3,DropGaussian,measured,20.12,0.741,0.186
+Sparse views,LLFF,,trex,3,Recovered inputs + standard 3DGS,measured,14.16,0.526,0.362
+Sparse views,LLFF,,trex,6,Standard 3DGS,measured,14.76,0.586,0.366
+Sparse views,LLFF,,trex,6,DNGaussian,measured,21.82,0.785,0.194
+Sparse views,LLFF,,trex,6,FSGS,measured,23.56,0.854,0.132
+Sparse views,LLFF,,trex,6,CoR-GS,measured,23.39,0.858,0.115
+Sparse views,LLFF,,trex,6,DropGaussian,measured,23.20,0.856,0.118
+Sparse views,LLFF,,trex,6,Recovered inputs + standard 3DGS,measured,19.48,0.754,0.213
+Sparse views,LLFF,,trex,9,Standard 3DGS,measured,19.96,0.793,0.204
+Sparse views,LLFF,,trex,9,DNGaussian,measured,23.00,0.820,0.177
+Sparse views,LLFF,,trex,9,FSGS,measured,25.22,0.897,0.103
+Sparse views,LLFF,,trex,9,CoR-GS,measured,26.32,0.916,0.079
+Sparse views,LLFF,,trex,9,DropGaussian,measured,26.44,0.916,0.077
+Sparse views,LLFF,,trex,9,Recovered inputs + standard 3DGS,measured,22.32,0.839,0.151
+Sparse views,LLFF,,horns,3,Standard 3DGS,measured,15.24,0.408,0.433
+Sparse views,LLFF,,horns,3,DNGaussian,measured,18.45,0.608,0.351
+Sparse views,LLFF,,horns,3,FSGS,measured,17.98,0.618,0.283
+Sparse views,LLFF,,horns,3,CoR-GS,measured,16.92,0.587,0.304
+Sparse views,LLFF,,horns,3,DropGaussian,measured,17.31,0.581,0.316
+Sparse views,LLFF,,horns,3,Recovered inputs + standard 3DGS,measured,16.72,0.603,0.294
+Sparse views,LLFF,,horns,6,Standard 3DGS,measured,17.94,0.591,0.320
+Sparse views,LLFF,,horns,6,DNGaussian,measured,21.92,0.751,0.269
+Sparse views,LLFF,,horns,6,FSGS,measured,23.94,0.840,0.150
+Sparse views,LLFF,,horns,6,CoR-GS,measured,22.97,0.826,0.154
+Sparse views,LLFF,,horns,6,DropGaussian,measured,22.93,0.824,0.155
+Sparse views,LLFF,,horns,6,Recovered inputs + standard 3DGS,measured,20.05,0.707,0.239
+Sparse views,LLFF,,horns,9,Standard 3DGS,measured,22.08,0.774,0.194
+Sparse views,LLFF,,horns,9,DNGaussian,measured,23.26,0.788,0.254
+Sparse views,LLFF,,horns,9,FSGS,measured,25.06,0.881,0.127
+Sparse views,LLFF,,horns,9,CoR-GS,measured,24.55,0.881,0.114
+Sparse views,LLFF,,horns,9,DropGaussian,measured,24.84,0.884,0.112
+Sparse views,LLFF,,horns,9,Recovered inputs + standard 3DGS,measured,22.49,0.808,0.161
+Sparse views,LLFF,,flower,3,Standard 3DGS,measured,16.02,0.387,0.424
+Sparse views,LLFF,,flower,3,DNGaussian,measured,18.80,0.571,0.312
+Sparse views,LLFF,,flower,3,FSGS,measured,15.77,0.355,0.432
+Sparse views,LLFF,,flower,3,CoR-GS,measured,15.37,0.365,0.420
+Sparse views,LLFF,,flower,3,DropGaussian,measured,16.90,0.419,0.384
+Sparse views,LLFF,,flower,3,Recovered inputs + standard 3DGS,measured,17.45,0.475,0.365
+Sparse views,LLFF,,flower,6,Standard 3DGS,measured,22.37,0.729,0.178
+Sparse views,LLFF,,flower,6,DNGaussian,measured,23.32,0.756,0.192
+Sparse views,LLFF,,flower,6,FSGS,measured,23.26,0.778,0.146
+Sparse views,LLFF,,flower,6,CoR-GS,measured,22.28,0.755,0.158
+Sparse views,LLFF,,flower,6,DropGaussian,measured,22.74,0.768,0.153
+Sparse views,LLFF,,flower,6,Recovered inputs + standard 3DGS,measured,22.93,0.743,0.170
+Sparse views,LLFF,,flower,9,Standard 3DGS,measured,24.79,0.814,0.124
+Sparse views,LLFF,,flower,9,DNGaussian,measured,24.59,0.794,0.176
+Sparse views,LLFF,,flower,9,FSGS,measured,26.25,0.854,0.098
+Sparse views,LLFF,,flower,9,CoR-GS,measured,25.32,0.828,0.122
+Sparse views,LLFF,,flower,9,DropGaussian,measured,25.49,0.833,0.117
+Sparse views,LLFF,,flower,9,Recovered inputs + standard 3DGS,measured,24.57,0.805,0.133
+Sparse views,LLFF,,leaves,3,Standard 3DGS,measured,12.12,0.228,0.465
+Sparse views,LLFF,,leaves,3,DNGaussian,measured,15.26,0.465,0.320
+Sparse views,LLFF,,leaves,3,FSGS,measured,10.84,0.108,0.546
+Sparse views,LLFF,,leaves,3,CoR-GS,measured,11.73,0.165,0.481
+Sparse views,LLFF,,leaves,3,DropGaussian,measured,11.86,0.179,0.470
+Sparse views,LLFF,,leaves,3,Recovered inputs + standard 3DGS,measured,13.55,0.357,0.377
+Sparse views,LLFF,,leaves,6,Standard 3DGS,measured,14.05,0.392,0.391
+Sparse views,LLFF,,leaves,6,DNGaussian,measured,17.70,0.605,0.266
+Sparse views,LLFF,,leaves,6,FSGS,measured,15.15,0.445,0.314
+Sparse views,LLFF,,leaves,6,CoR-GS,measured,13.42,0.289,0.429
+Sparse views,LLFF,,leaves,6,DropGaussian,measured,15.23,0.473,0.311
+Sparse views,LLFF,,leaves,6,Recovered inputs + standard 3DGS,measured,15.22,0.478,0.326
+Sparse views,LLFF,,leaves,9,Standard 3DGS,measured,15.83,0.523,0.314
+Sparse views,LLFF,,leaves,9,DNGaussian,measured,17.95,0.630,0.262
+Sparse views,LLFF,,leaves,9,FSGS,measured,17.05,0.575,0.255
+Sparse views,LLFF,,leaves,9,CoR-GS,measured,13.92,0.316,0.447
+Sparse views,LLFF,,leaves,9,DropGaussian,measured,15.39,0.427,0.334
+Sparse views,LLFF,,leaves,9,Recovered inputs + standard 3DGS,measured,16.60,0.579,0.272
+Sparse views,LLFF,,orchids,3,Standard 3DGS,measured,14.30,0.392,0.347
+Sparse views,LLFF,,orchids,3,DNGaussian,measured,15.35,0.440,0.319
+Sparse views,LLFF,,orchids,3,FSGS,measured,16.04,0.488,0.271
+Sparse views,LLFF,,orchids,3,CoR-GS,measured,15.27,0.460,0.284
+Sparse views,LLFF,,orchids,3,DropGaussian,measured,15.80,0.484,0.270
+Sparse views,LLFF,,orchids,3,Recovered inputs + standard 3DGS,measured,15.50,0.490,0.259
+Sparse views,LLFF,,orchids,6,Standard 3DGS,measured,15.96,0.519,0.280
+Sparse views,LLFF,,orchids,6,DNGaussian,measured,17.15,0.543,0.273
+Sparse views,LLFF,,orchids,6,FSGS,measured,17.81,0.602,0.215
+Sparse views,LLFF,,orchids,6,CoR-GS,measured,16.96,0.579,0.225
+Sparse views,LLFF,,orchids,6,DropGaussian,measured,17.36,0.594,0.213
+Sparse views,LLFF,,orchids,6,Recovered inputs + standard 3DGS,measured,16.13,0.534,0.250
+Sparse views,LLFF,,orchids,9,Standard 3DGS,measured,16.79,0.574,0.249
+Sparse views,LLFF,,orchids,9,DNGaussian,measured,18.03,0.590,0.259
+Sparse views,LLFF,,orchids,9,FSGS,measured,18.53,0.653,0.190
+Sparse views,LLFF,,orchids,9,CoR-GS,measured,18.13,0.640,0.194
+Sparse views,LLFF,,orchids,9,DropGaussian,measured,18.40,0.653,0.184
+Sparse views,LLFF,,orchids,9,Recovered inputs + standard 3DGS,measured,16.47,0.563,0.251
+Sparse views,LLFF,,fortress,3,Standard 3DGS,measured,17.08,0.479,0.317
+Sparse views,LLFF,,fortress,3,DNGaussian,measured,20.97,0.429,0.327
+Sparse views,LLFF,,fortress,3,FSGS,measured,23.62,0.746,0.169
+Sparse views,LLFF,,fortress,3,CoR-GS,measured,23.91,0.775,0.149
+Sparse views,LLFF,,fortress,3,DropGaussian,measured,23.61,0.760,0.163
+Sparse views,LLFF,,fortress,3,Recovered inputs + standard 3DGS,measured,19.78,0.761,0.159
+Sparse views,LLFF,,fortress,6,Standard 3DGS,measured,21.17,0.741,0.181
+Sparse views,LLFF,,fortress,6,DNGaussian,measured,24.80,0.596,0.389
+Sparse views,LLFF,,fortress,6,FSGS,measured,27.09,0.865,0.106
+Sparse views,LLFF,,fortress,6,CoR-GS,measured,27.34,0.873,0.088
+Sparse views,LLFF,,fortress,6,DropGaussian,measured,27.15,0.871,0.098
+Sparse views,LLFF,,fortress,6,Recovered inputs + standard 3DGS,measured,22.71,0.827,0.130
+Sparse views,LLFF,,fortress,9,Standard 3DGS,measured,24.04,0.790,0.147
+Sparse views,LLFF,,fortress,9,DNGaussian,measured,25.58,0.623,0.402
+Sparse views,LLFF,,fortress,9,FSGS,measured,28.74,0.881,0.086
+Sparse views,LLFF,,fortress,9,CoR-GS,measured,27.78,0.876,0.082
+Sparse views,LLFF,,fortress,9,DropGaussian,measured,27.99,0.880,0.092
+Sparse views,LLFF,,fortress,9,Recovered inputs + standard 3DGS,measured,25.33,0.816,0.126
+Sparse views,Mip-NeRF 360,,room,12,Standard 3DGS,measured,19.08,0.637,0.371
+Sparse views,Mip-NeRF 360,,room,12,DNGaussian,measured,12.88,0.436,0.618
+Sparse views,Mip-NeRF 360,,room,12,FSGS,measured,20.07,0.708,0.344
+Sparse views,Mip-NeRF 360,,room,12,CoR-GS,measured,20.24,0.728,0.325
+Sparse views,Mip-NeRF 360,,room,12,DropGaussian,measured,19.49,0.709,0.349
+Sparse views,Mip-NeRF 360,,room,12,Recovered inputs + standard 3DGS,measured,19.98,0.705,0.301
+Sparse views,Mip-NeRF 360,,room,24,Standard 3DGS,measured,23.42,0.788,0.248
+Sparse views,Mip-NeRF 360,,room,24,DNGaussian,measured,13.96,0.493,0.617
+Sparse views,Mip-NeRF 360,,room,24,FSGS,measured,24.55,0.834,0.214
+Sparse views,Mip-NeRF 360,,room,24,CoR-GS,measured,24.76,0.840,0.210
+Sparse views,Mip-NeRF 360,,room,24,DropGaussian,measured,24.39,0.830,0.228
+Sparse views,Mip-NeRF 360,,room,24,Recovered inputs + standard 3DGS,measured,24.17,0.812,0.212
+Sparse views,Mip-NeRF 360,,stump,12,Standard 3DGS,measured,15.32,0.193,0.580
+Sparse views,Mip-NeRF 360,,stump,12,DNGaussian,measured,16.98,0.325,0.674
+Sparse views,Mip-NeRF 360,,stump,12,FSGS,measured,17.50,0.309,0.624
+Sparse views,Mip-NeRF 360,,stump,12,CoR-GS,measured,17.31,0.304,0.631
+Sparse views,Mip-NeRF 360,,stump,12,DropGaussian,measured,17.12,0.289,0.626
+Sparse views,Mip-NeRF 360,,stump,12,Recovered inputs + standard 3DGS,measured,16.32,0.204,0.551
+Sparse views,Mip-NeRF 360,,stump,24,Standard 3DGS,measured,21.07,0.520,0.367
+Sparse views,Mip-NeRF 360,,stump,24,DNGaussian,measured,18.43,0.348,0.656
+Sparse views,Mip-NeRF 360,,stump,24,FSGS,measured,22.24,0.574,0.405
+Sparse views,Mip-NeRF 360,,stump,24,CoR-GS,measured,21.68,0.547,0.420
+Sparse views,Mip-NeRF 360,,stump,24,DropGaussian,measured,22.55,0.582,0.406
+Sparse views,Mip-NeRF 360,,stump,24,Recovered inputs + standard 3DGS,measured,21.54,0.559,0.338
+Sparse views,Mip-NeRF 360,,bonsai,12,Standard 3DGS,measured,16.96,0.592,0.375
+Sparse views,Mip-NeRF 360,,bonsai,12,DNGaussian,measured,13.85,0.404,0.601
+Sparse views,Mip-NeRF 360,,bonsai,12,FSGS,measured,19.14,0.649,0.352
+Sparse views,Mip-NeRF 360,,bonsai,12,CoR-GS,measured,19.56,0.658,0.360
+Sparse views,Mip-NeRF 360,,bonsai,12,DropGaussian,measured,19.10,0.658,0.350
+Sparse views,Mip-NeRF 360,,bonsai,12,Recovered inputs + standard 3DGS,measured,17.65,0.635,0.325
+Sparse views,Mip-NeRF 360,,bonsai,24,Standard 3DGS,measured,21.80,0.790,0.231
+Sparse views,Mip-NeRF 360,,bonsai,24,DNGaussian,measured,15.18,0.478,0.596
+Sparse views,Mip-NeRF 360,,bonsai,24,FSGS,measured,24.27,0.827,0.215
+Sparse views,Mip-NeRF 360,,bonsai,24,CoR-GS,measured,23.88,0.819,0.222
+Sparse views,Mip-NeRF 360,,bonsai,24,DropGaussian,measured,24.08,0.823,0.229
+Sparse views,Mip-NeRF 360,,bonsai,24,Recovered inputs + standard 3DGS,measured,22.80,0.823,0.190
+Sparse views,Mip-NeRF 360,,garden,12,Standard 3DGS,measured,17.93,0.447,0.380
+Sparse views,Mip-NeRF 360,,garden,12,DNGaussian,measured,14.17,0.286,0.749
+Sparse views,Mip-NeRF 360,,garden,12,FSGS,measured,19.42,0.508,0.411
+Sparse views,Mip-NeRF 360,,garden,12,CoR-GS,measured,19.51,0.507,0.427
+Sparse views,Mip-NeRF 360,,garden,12,DropGaussian,measured,19.74,0.522,0.414
+Sparse views,Mip-NeRF 360,,garden,12,Recovered inputs + standard 3DGS,measured,18.75,0.498,0.334
+Sparse views,Mip-NeRF 360,,garden,24,Standard 3DGS,measured,22.36,0.705,0.204
+Sparse views,Mip-NeRF 360,,garden,24,DNGaussian,measured,15.91,0.305,0.717
+Sparse views,Mip-NeRF 360,,garden,24,FSGS,measured,23.46,0.731,0.225
+Sparse views,Mip-NeRF 360,,garden,24,CoR-GS,measured,23.18,0.723,0.234
+Sparse views,Mip-NeRF 360,,garden,24,DropGaussian,measured,23.60,0.732,0.250
+Sparse views,Mip-NeRF 360,,garden,24,Recovered inputs + standard 3DGS,measured,22.05,0.702,0.198
+Sparse views,Mip-NeRF 360,,bicycle,12,Standard 3DGS,measured,15.71,0.252,0.516
+Sparse views,Mip-NeRF 360,,bicycle,12,DNGaussian,measured,14.51,0.273,0.713
+Sparse views,Mip-NeRF 360,,bicycle,12,FSGS,measured,18.03,0.365,0.565
+Sparse views,Mip-NeRF 360,,bicycle,12,CoR-GS,measured,18.35,0.369,0.577
+Sparse views,Mip-NeRF 360,,bicycle,12,DropGaussian,measured,17.93,0.367,0.572
+Sparse views,Mip-NeRF 360,,bicycle,12,Recovered inputs + standard 3DGS,measured,16.21,0.239,0.500
+Sparse views,Mip-NeRF 360,,bicycle,24,Standard 3DGS,measured,18.78,0.396,0.413
+Sparse views,Mip-NeRF 360,,bicycle,24,DNGaussian,measured,15.65,0.299,0.709
+Sparse views,Mip-NeRF 360,,bicycle,24,FSGS,measured,20.65,0.462,0.495
+Sparse views,Mip-NeRF 360,,bicycle,24,CoR-GS,measured,19.50,0.448,0.503
+Sparse views,Mip-NeRF 360,,bicycle,24,DropGaussian,measured,20.93,0.471,0.491
+Sparse views,Mip-NeRF 360,,bicycle,24,Recovered inputs + standard 3DGS,measured,19.69,0.457,0.349
+Sparse views,Mip-NeRF 360,,counter,12,Standard 3DGS,measured,16.73,0.504,0.416
+Sparse views,Mip-NeRF 360,,counter,12,DNGaussian,measured,12.22,0.357,0.671
+Sparse views,Mip-NeRF 360,,counter,12,FSGS,measured,18.31,0.592,0.390
+Sparse views,Mip-NeRF 360,,counter,12,CoR-GS,measured,19.07,0.622,0.377
+Sparse views,Mip-NeRF 360,,counter,12,DropGaussian,measured,18.06,0.609,0.383
+Sparse views,Mip-NeRF 360,,counter,12,Recovered inputs + standard 3DGS,measured,17.61,0.585,0.348
+Sparse views,Mip-NeRF 360,,counter,24,Standard 3DGS,measured,21.20,0.720,0.257
+Sparse views,Mip-NeRF 360,,counter,24,DNGaussian,measured,13.12,0.409,0.668
+Sparse views,Mip-NeRF 360,,counter,24,FSGS,measured,23.03,0.768,0.244
+Sparse views,Mip-NeRF 360,,counter,24,CoR-GS,measured,23.10,0.767,0.236
+Sparse views,Mip-NeRF 360,,counter,24,DropGaussian,measured,22.91,0.774,0.248
+Sparse views,Mip-NeRF 360,,counter,24,Recovered inputs + standard 3DGS,measured,22.42,0.755,0.219
+Sparse views,Mip-NeRF 360,,kitchen,12,Standard 3DGS,measured,19.68,0.665,0.299
+Sparse views,Mip-NeRF 360,,kitchen,12,DNGaussian,measured,13.18,0.330,0.692
+Sparse views,Mip-NeRF 360,,kitchen,12,FSGS,measured,18.85,0.694,0.293
+Sparse views,Mip-NeRF 360,,kitchen,12,CoR-GS,measured,19.73,0.722,0.273
+Sparse views,Mip-NeRF 360,,kitchen,12,DropGaussian,measured,19.81,0.729,0.274
+Sparse views,Mip-NeRF 360,,kitchen,12,Recovered inputs + standard 3DGS,measured,19.61,0.715,0.266
+Sparse views,Mip-NeRF 360,,kitchen,24,Standard 3DGS,measured,23.03,0.825,0.170
+Sparse views,Mip-NeRF 360,,kitchen,24,DNGaussian,measured,14.18,0.355,0.679
+Sparse views,Mip-NeRF 360,,kitchen,24,FSGS,measured,23.05,0.835,0.164
+Sparse views,Mip-NeRF 360,,kitchen,24,CoR-GS,measured,22.92,0.835,0.164
+Sparse views,Mip-NeRF 360,,kitchen,24,DropGaussian,measured,23.47,0.842,0.173
+Sparse views,Mip-NeRF 360,,kitchen,24,Recovered inputs + standard 3DGS,measured,20.73,0.786,0.201
+Sparse views,Blender,,mic,8,Standard 3DGS,measured,28.03,0.959,0.034
+Sparse views,Blender,,mic,8,DNGaussian,measured,28.09,0.959,0.034
+Sparse views,Blender,,mic,8,FSGS,measured,21.79,0.922,0.074
+Sparse views,Blender,,mic,8,CoR-GS,measured,28.07,0.960,0.035
+Sparse views,Blender,,mic,8,DropGaussian,measured,27.93,0.958,0.036
+Sparse views,Blender,,mic,8,Recovered inputs + standard 3DGS,measured,27.72,0.958,0.035
+Sparse views,Blender,,lego,8,Standard 3DGS,measured,22.58,0.849,0.121
+Sparse views,Blender,,lego,8,DNGaussian,measured,23.74,0.866,0.109
+Sparse views,Blender,,lego,8,FSGS,measured,17.28,0.814,0.141
+Sparse views,Blender,,lego,8,CoR-GS,measured,22.03,0.859,0.118
+Sparse views,Blender,,lego,8,DropGaussian,measured,23.19,0.866,0.111
+Sparse views,Blender,,lego,8,Recovered inputs + standard 3DGS,measured,25.10,0.897,0.084
+Sparse views,Blender,,ship,8,Standard 3DGS,failed (worst score assigned),21.57,0.768,0.183
+Sparse views,Blender,,ship,8,DNGaussian,measured,21.57,0.768,0.183
+Sparse views,Blender,,ship,8,FSGS,failed (worst score assigned),21.57,0.768,0.183
+Sparse views,Blender,,ship,8,CoR-GS,failed (worst score assigned),21.57,0.768,0.183
+Sparse views,Blender,,ship,8,DropGaussian,failed (worst score assigned),21.57,0.768,0.183
+Sparse views,Blender,,ship,8,Recovered inputs + standard 3DGS,measured,22.24,0.787,0.160
+Sparse views,Blender,,chair,8,Standard 3DGS,measured,25.33,0.910,0.069
+Sparse views,Blender,,chair,8,DNGaussian,measured,25.05,0.907,0.071
+Sparse views,Blender,,chair,8,FSGS,measured,17.69,0.855,0.174
+Sparse views,Blender,,chair,8,CoR-GS,measured,25.92,0.921,0.071
+Sparse views,Blender,,chair,8,DropGaussian,measured,25.09,0.916,0.077
+Sparse views,Blender,,chair,8,Recovered inputs + standard 3DGS,measured,25.46,0.912,0.074
+Sparse views,Blender,,drums,8,Standard 3DGS,measured,19.23,0.842,0.119
+Sparse views,Blender,,drums,8,DNGaussian,measured,20.34,0.860,0.101
+Sparse views,Blender,,drums,8,FSGS,measured,15.34,0.769,0.230
+Sparse views,Blender,,drums,8,CoR-GS,measured,17.02,0.789,0.196
+Sparse views,Blender,,drums,8,DropGaussian,measured,15.79,0.782,0.204
+Sparse views,Blender,,drums,8,Recovered inputs + standard 3DGS,measured,18.98,0.839,0.126
+Sparse views,Blender,,ficus,8,Standard 3DGS,failed (worst score assigned),20.11,0.870,0.106
+Sparse views,Blender,,ficus,8,DNGaussian,measured,25.10,0.935,0.049
+Sparse views,Blender,,ficus,8,FSGS,failed (worst score assigned),20.11,0.870,0.106
+Sparse views,Blender,,ficus,8,CoR-GS,failed (worst score assigned),20.11,0.870,0.106
+Sparse views,Blender,,ficus,8,DropGaussian,failed (worst score assigned),20.11,0.870,0.106
+Sparse views,Blender,,ficus,8,Recovered inputs + standard 3DGS,measured,20.11,0.870,0.106
+Sparse views,Blender,,hotdog,8,Standard 3DGS,measured,27.45,0.930,0.066
+Sparse views,Blender,,hotdog,8,DNGaussian,measured,28.88,0.944,0.055
+Sparse views,Blender,,hotdog,8,FSGS,measured,20.00,0.905,0.099
+Sparse views,Blender,,hotdog,8,CoR-GS,measured,29.36,0.946,0.055
+Sparse views,Blender,,hotdog,8,DropGaussian,measured,28.65,0.942,0.063
+Sparse views,Blender,,hotdog,8,Recovered inputs + standard 3DGS,measured,25.51,0.921,0.079
+Sparse views,Blender,,materials,8,Standard 3DGS,measured,18.43,0.803,0.151
+Sparse views,Blender,,materials,8,DNGaussian,measured,20.05,0.833,0.123
+Sparse views,Blender,,materials,8,FSGS,measured,17.23,0.793,0.171
+Sparse views,Blender,,materials,8,CoR-GS,measured,19.94,0.838,0.124
+Sparse views,Blender,,materials,8,DropGaussian,measured,20.05,0.836,0.120
+Sparse views,Blender,,materials,8,Recovered inputs + standard 3DGS,measured,18.71,0.814,0.144
+Sparse views,DTU,,scan8,3,Standard 3DGS,measured,8.48,0.587,0.375
+Sparse views,DTU,,scan8,3,DNGaussian,failed (worst score assigned),8.00,0.587,0.403
+Sparse views,DTU,,scan8,3,FSGS,measured,8.00,0.606,0.403
+Sparse views,DTU,,scan8,3,CoR-GS,measured,16.44,0.769,0.250
+Sparse views,DTU,,scan8,3,DropGaussian,measured,15.04,0.747,0.276
+Sparse views,DTU,,scan8,3,Recovered inputs + standard 3DGS,measured,21.06,0.850,0.124
+Sparse views,DTU,,scan8,6,Standard 3DGS,measured,18.89,0.781,0.197
+Sparse views,DTU,,scan8,6,DNGaussian,failed (worst score assigned),18.89,0.781,0.197
+Sparse views,DTU,,scan8,6,FSGS,measured,25.11,0.877,0.156
+Sparse views,DTU,,scan8,6,CoR-GS,measured,21.61,0.842,0.157
+Sparse views,DTU,,scan8,6,DropGaussian,measured,21.92,0.859,0.155
+Sparse views,DTU,,scan8,6,Recovered inputs + standard 3DGS,measured,24.28,0.868,0.102
+Sparse views,DTU,,scan8,9,Standard 3DGS,measured,22.27,0.864,0.132
+Sparse views,DTU,,scan8,9,DNGaussian,measured,13.62,0.709,0.308
+Sparse views,DTU,,scan8,9,FSGS,measured,27.11,0.913,0.117
+Sparse views,DTU,,scan8,9,CoR-GS,measured,26.29,0.890,0.121
+Sparse views,DTU,,scan8,9,DropGaussian,measured,27.08,0.902,0.115
+Sparse views,DTU,,scan8,9,Recovered inputs + standard 3DGS,measured,26.55,0.889,0.092
+Sparse views,DTU,,scan21,3,Standard 3DGS,measured,10.01,0.412,0.459
+Sparse views,DTU,,scan21,3,DNGaussian,failed (worst score assigned),10.01,0.412,0.459
+Sparse views,DTU,,scan21,3,FSGS,measured,12.99,0.521,0.337
+Sparse views,DTU,,scan21,3,CoR-GS,measured,12.76,0.577,0.295
+Sparse views,DTU,,scan21,3,DropGaussian,measured,13.25,0.591,0.304
+Sparse views,DTU,,scan21,3,Recovered inputs + standard 3DGS,measured,17.06,0.722,0.185
+Sparse views,DTU,,scan21,6,Standard 3DGS,measured,17.10,0.763,0.175
+Sparse views,DTU,,scan21,6,DNGaussian,measured,10.93,0.369,0.527
+Sparse views,DTU,,scan21,6,FSGS,measured,17.46,0.793,0.165
+Sparse views,DTU,,scan21,6,CoR-GS,measured,17.70,0.807,0.138
+Sparse views,DTU,,scan21,6,DropGaussian,measured,17.47,0.804,0.151
+Sparse views,DTU,,scan21,6,Recovered inputs + standard 3DGS,measured,20.58,0.850,0.111
+Sparse views,DTU,,scan21,9,Standard 3DGS,measured,19.80,0.853,0.110
+Sparse views,DTU,,scan21,9,DNGaussian,measured,11.41,0.416,0.499
+Sparse views,DTU,,scan21,9,FSGS,measured,21.71,0.883,0.108
+Sparse views,DTU,,scan21,9,CoR-GS,measured,21.49,0.891,0.081
+Sparse views,DTU,,scan21,9,DropGaussian,measured,21.81,0.894,0.088
+Sparse views,DTU,,scan21,9,Recovered inputs + standard 3DGS,measured,22.79,0.899,0.077
+Sparse views,DTU,,scan30,3,Standard 3DGS,failed (worst score assigned),19.86,0.933,0.052
+Sparse views,DTU,,scan30,3,DNGaussian,failed (worst score assigned),19.86,0.933,0.052
+Sparse views,DTU,,scan30,3,FSGS,failed (worst score assigned),19.86,0.933,0.052
+Sparse views,DTU,,scan30,3,CoR-GS,failed (worst score assigned),19.86,0.933,0.052
+Sparse views,DTU,,scan30,3,DropGaussian,failed (worst score assigned),19.86,0.933,0.052
+Sparse views,DTU,,scan30,3,Recovered inputs + standard 3DGS,measured,19.86,0.933,0.052
+Sparse views,DTU,,scan30,6,Standard 3DGS,measured,23.52,0.943,0.045
+Sparse views,DTU,,scan30,6,DNGaussian,measured,15.73,0.891,0.106
+Sparse views,DTU,,scan30,6,FSGS,measured,26.72,0.959,0.051
+Sparse views,DTU,,scan30,6,CoR-GS,measured,25.99,0.964,0.035
+Sparse views,DTU,,scan30,6,DropGaussian,measured,27.82,0.964,0.042
+Sparse views,DTU,,scan30,6,Recovered inputs + standard 3DGS,measured,26.80,0.963,0.029
+Sparse views,DTU,,scan30,9,Standard 3DGS,measured,24.09,0.956,0.038
+Sparse views,DTU,,scan30,9,DNGaussian,measured,8.45,0.842,0.164
+Sparse views,DTU,,scan30,9,FSGS,measured,29.85,0.977,0.030
+Sparse views,DTU,,scan30,9,CoR-GS,measured,29.41,0.976,0.022
+Sparse views,DTU,,scan30,9,DropGaussian,measured,30.27,0.977,0.024
+Sparse views,DTU,,scan30,9,Recovered inputs + standard 3DGS,measured,28.20,0.969,0.024
+Sparse views,DTU,,scan31,3,Standard 3DGS,measured,10.66,0.620,0.317
+Sparse views,DTU,,scan31,3,DNGaussian,measured,8.08,0.490,0.462
+Sparse views,DTU,,scan31,3,FSGS,measured,14.34,0.702,0.242
+Sparse views,DTU,,scan31,3,CoR-GS,measured,15.38,0.745,0.196
+Sparse views,DTU,,scan31,3,DropGaussian,measured,14.17,0.732,0.218
+Sparse views,DTU,,scan31,3,Recovered inputs + standard 3DGS,measured,17.81,0.816,0.128
+Sparse views,DTU,,scan31,6,Standard 3DGS,measured,19.65,0.822,0.135
+Sparse views,DTU,,scan31,6,DNGaussian,measured,14.42,0.653,0.308
+Sparse views,DTU,,scan31,6,FSGS,measured,20.52,0.867,0.108
+Sparse views,DTU,,scan31,6,CoR-GS,measured,20.83,0.869,0.093
+Sparse views,DTU,,scan31,6,DropGaussian,measured,21.05,0.875,0.098
+Sparse views,DTU,,scan31,6,Recovered inputs + standard 3DGS,measured,21.74,0.878,0.085
+Sparse views,DTU,,scan31,9,Standard 3DGS,measured,19.52,0.873,0.094
+Sparse views,DTU,,scan31,9,DNGaussian,measured,15.27,0.680,0.300
+Sparse views,DTU,,scan31,9,FSGS,measured,22.70,0.908,0.080
+Sparse views,DTU,,scan31,9,CoR-GS,measured,23.54,0.913,0.063
+Sparse views,DTU,,scan31,9,DropGaussian,measured,22.54,0.911,0.072
+Sparse views,DTU,,scan31,9,Recovered inputs + standard 3DGS,measured,23.36,0.903,0.069
+Sparse views,DTU,,scan34,3,Standard 3DGS,measured,12.35,0.552,0.339
+Sparse views,DTU,,scan34,3,DNGaussian,measured,8.17,0.428,0.484
+Sparse views,DTU,,scan34,3,FSGS,measured,16.16,0.707,0.252
+Sparse views,DTU,,scan34,3,CoR-GS,measured,17.81,0.771,0.179
+Sparse views,DTU,,scan34,3,DropGaussian,measured,17.17,0.765,0.205
+Sparse views,DTU,,scan34,3,Recovered inputs + standard 3DGS,measured,21.35,0.808,0.132
+Sparse views,DTU,,scan34,6,Standard 3DGS,measured,21.32,0.807,0.133
+Sparse views,DTU,,scan34,6,DNGaussian,measured,13.96,0.481,0.382
+Sparse views,DTU,,scan34,6,FSGS,measured,22.56,0.841,0.157
+Sparse views,DTU,,scan34,6,CoR-GS,measured,21.84,0.835,0.127
+Sparse views,DTU,,scan34,6,DropGaussian,measured,21.24,0.832,0.158
+Sparse views,DTU,,scan34,6,Recovered inputs + standard 3DGS,measured,24.25,0.860,0.098
+Sparse views,DTU,,scan34,9,Standard 3DGS,measured,23.57,0.875,0.087
+Sparse views,DTU,,scan34,9,DNGaussian,measured,15.81,0.525,0.339
+Sparse views,DTU,,scan34,9,FSGS,measured,25.51,0.900,0.115
+Sparse views,DTU,,scan34,9,CoR-GS,measured,24.44,0.903,0.079
+Sparse views,DTU,,scan34,9,DropGaussian,measured,25.23,0.897,0.108
+Sparse views,DTU,,scan34,9,Recovered inputs + standard 3DGS,measured,25.66,0.890,0.077
+Sparse views,DTU,,scan38,3,Standard 3DGS,measured,10.98,0.449,0.433
+Sparse views,DTU,,scan38,3,DNGaussian,measured,7.36,0.347,0.617
+Sparse views,DTU,,scan38,3,FSGS,measured,15.26,0.625,0.339
+Sparse views,DTU,,scan38,3,CoR-GS,measured,15.03,0.674,0.264
+Sparse views,DTU,,scan38,3,DropGaussian,measured,16.37,0.683,0.279
+Sparse views,DTU,,scan38,3,Recovered inputs + standard 3DGS,measured,18.60,0.775,0.168
+Sparse views,DTU,,scan38,6,Standard 3DGS,measured,21.17,0.785,0.161
+Sparse views,DTU,,scan38,6,DNGaussian,measured,16.08,0.544,0.384
+Sparse views,DTU,,scan38,6,FSGS,measured,22.34,0.839,0.184
+Sparse views,DTU,,scan38,6,CoR-GS,measured,21.02,0.831,0.139
+Sparse views,DTU,,scan38,6,DropGaussian,measured,21.93,0.838,0.158
+Sparse views,DTU,,scan38,6,Recovered inputs + standard 3DGS,measured,22.98,0.851,0.109
+Sparse views,DTU,,scan38,9,Standard 3DGS,measured,23.03,0.866,0.101
+Sparse views,DTU,,scan38,9,DNGaussian,measured,14.90,0.463,0.432
+Sparse views,DTU,,scan38,9,FSGS,measured,24.51,0.891,0.135
+Sparse views,DTU,,scan38,9,CoR-GS,measured,24.37,0.895,0.089
+Sparse views,DTU,,scan38,9,DropGaussian,measured,25.22,0.896,0.111
+Sparse views,DTU,,scan38,9,Recovered inputs + standard 3DGS,measured,24.28,0.888,0.083
+Sparse views,DTU,,scan40,3,Standard 3DGS,measured,8.36,0.561,0.374
+Sparse views,DTU,,scan40,3,DNGaussian,failed (worst score assigned),8.36,0.561,0.374
+Sparse views,DTU,,scan40,3,FSGS,measured,15.97,0.635,0.333
+Sparse views,DTU,,scan40,3,CoR-GS,measured,14.58,0.641,0.284
+Sparse views,DTU,,scan40,3,DropGaussian,measured,16.92,0.651,0.294
+Sparse views,DTU,,scan40,3,Recovered inputs + standard 3DGS,measured,22.55,0.840,0.127
+Sparse views,DTU,,scan40,6,Standard 3DGS,measured,19.33,0.813,0.156
+Sparse views,DTU,,scan40,6,DNGaussian,measured,13.93,0.610,0.310
+Sparse views,DTU,,scan40,6,FSGS,measured,19.12,0.838,0.189
+Sparse views,DTU,,scan40,6,CoR-GS,measured,21.30,0.862,0.139
+Sparse views,DTU,,scan40,6,DropGaussian,measured,22.18,0.862,0.152
+Sparse views,DTU,,scan40,6,Recovered inputs + standard 3DGS,measured,23.99,0.879,0.101
+Sparse views,DTU,,scan40,9,Standard 3DGS,measured,17.08,0.825,0.158
+Sparse views,DTU,,scan40,9,DNGaussian,measured,17.22,0.683,0.256
+Sparse views,DTU,,scan40,9,FSGS,measured,25.48,0.894,0.150
+Sparse views,DTU,,scan40,9,CoR-GS,measured,24.15,0.904,0.101
+Sparse views,DTU,,scan40,9,DropGaussian,measured,25.40,0.910,0.106
+Sparse views,DTU,,scan40,9,Recovered inputs + standard 3DGS,measured,25.56,0.900,0.081
+Sparse views,DTU,,scan41,3,Standard 3DGS,measured,10.19,0.587,0.358
+Sparse views,DTU,,scan41,3,DNGaussian,failed (worst score assigned),10.19,0.587,0.358
+Sparse views,DTU,,scan41,3,FSGS,measured,15.61,0.722,0.275
+Sparse views,DTU,,scan41,3,CoR-GS,measured,18.21,0.803,0.169
+Sparse views,DTU,,scan41,3,DropGaussian,measured,17.18,0.786,0.207
+Sparse views,DTU,,scan41,3,Recovered inputs + standard 3DGS,measured,19.75,0.826,0.130
+Sparse views,DTU,,scan41,6,Standard 3DGS,measured,21.98,0.820,0.142
+Sparse views,DTU,,scan41,6,DNGaussian,measured,16.03,0.712,0.309
+Sparse views,DTU,,scan41,6,FSGS,measured,24.77,0.883,0.137
+Sparse views,DTU,,scan41,6,CoR-GS,measured,24.42,0.880,0.105
+Sparse views,DTU,,scan41,6,DropGaussian,measured,24.11,0.876,0.129
+Sparse views,DTU,,scan41,6,Recovered inputs + standard 3DGS,measured,24.58,0.882,0.086
+Sparse views,DTU,,scan41,9,Standard 3DGS,measured,23.76,0.892,0.093
+Sparse views,DTU,,scan41,9,DNGaussian,measured,19.08,0.766,0.238
+Sparse views,DTU,,scan41,9,FSGS,measured,26.81,0.927,0.099
+Sparse views,DTU,,scan41,9,CoR-GS,measured,26.29,0.926,0.072
+Sparse views,DTU,,scan41,9,DropGaussian,measured,26.99,0.931,0.084
+Sparse views,DTU,,scan41,9,Recovered inputs + standard 3DGS,measured,26.51,0.910,0.067
+Sparse views,DTU,,scan45,3,Standard 3DGS,measured,8.42,0.641,0.306
+Sparse views,DTU,,scan45,3,DNGaussian,measured,6.25,0.452,0.466
+Sparse views,DTU,,scan45,3,FSGS,measured,14.45,0.767,0.176
+Sparse views,DTU,,scan45,3,CoR-GS,measured,16.82,0.831,0.125
+Sparse views,DTU,,scan45,3,DropGaussian,measured,16.65,0.825,0.135
+Sparse views,DTU,,scan45,3,Recovered inputs + standard 3DGS,measured,15.39,0.819,0.125
+Sparse views,DTU,,scan45,6,Standard 3DGS,measured,20.39,0.878,0.090
+Sparse views,DTU,,scan45,6,DNGaussian,measured,12.59,0.603,0.355
+Sparse views,DTU,,scan45,6,FSGS,measured,21.14,0.897,0.080
+Sparse views,DTU,,scan45,6,CoR-GS,measured,20.79,0.896,0.076
+Sparse views,DTU,,scan45,6,DropGaussian,measured,19.77,0.890,0.084
+Sparse views,DTU,,scan45,6,Recovered inputs + standard 3DGS,measured,21.53,0.903,0.068
+Sparse views,DTU,,scan45,9,Standard 3DGS,measured,22.67,0.920,0.057
+Sparse views,DTU,,scan45,9,DNGaussian,measured,14.11,0.686,0.283
+Sparse views,DTU,,scan45,9,FSGS,measured,23.14,0.933,0.056
+Sparse views,DTU,,scan45,9,CoR-GS,measured,22.53,0.927,0.054
+Sparse views,DTU,,scan45,9,DropGaussian,measured,22.98,0.935,0.052
+Sparse views,DTU,,scan45,9,Recovered inputs + standard 3DGS,measured,23.29,0.924,0.053
+Sparse views,DTU,,scan55,3,Standard 3DGS,measured,18.20,0.832,0.134
+Sparse views,DTU,,scan55,3,DNGaussian,measured,8.77,0.634,0.265
+Sparse views,DTU,,scan55,3,FSGS,measured,18.16,0.844,0.140
+Sparse views,DTU,,scan55,3,CoR-GS,measured,20.15,0.888,0.098
+Sparse views,DTU,,scan55,3,DropGaussian,measured,21.14,0.897,0.101
+Sparse views,DTU,,scan55,3,Recovered inputs + standard 3DGS,measured,20.46,0.874,0.090
+Sparse views,DTU,,scan55,6,Standard 3DGS,measured,23.09,0.936,0.060
+Sparse views,DTU,,scan55,6,DNGaussian,measured,14.61,0.717,0.188
+Sparse views,DTU,,scan55,6,FSGS,measured,24.84,0.954,0.053
+Sparse views,DTU,,scan55,6,CoR-GS,measured,25.17,0.950,0.048
+Sparse views,DTU,,scan55,6,DropGaussian,measured,25.18,0.953,0.049
+Sparse views,DTU,,scan55,6,Recovered inputs + standard 3DGS,measured,24.96,0.952,0.042
+Sparse views,DTU,,scan55,9,Standard 3DGS,measured,25.95,0.957,0.039
+Sparse views,DTU,,scan55,9,DNGaussian,measured,20.25,0.865,0.127
+Sparse views,DTU,,scan55,9,FSGS,measured,27.84,0.969,0.041
+Sparse views,DTU,,scan55,9,CoR-GS,measured,27.33,0.967,0.034
+Sparse views,DTU,,scan55,9,DropGaussian,measured,27.92,0.970,0.036
+Sparse views,DTU,,scan55,9,Recovered inputs + standard 3DGS,measured,27.07,0.964,0.032
+Sparse views,DTU,,scan63,3,Standard 3DGS,measured,8.34,0.812,0.178
+Sparse views,DTU,,scan63,3,DNGaussian,failed (worst score assigned),8.34,0.812,0.178
+Sparse views,DTU,,scan63,3,FSGS,measured,16.96,0.896,0.103
+Sparse views,DTU,,scan63,3,CoR-GS,measured,20.18,0.936,0.058
+Sparse views,DTU,,scan63,3,DropGaussian,measured,20.91,0.939,0.063
+Sparse views,DTU,,scan63,3,Recovered inputs + standard 3DGS,measured,21.09,0.945,0.042
+Sparse views,DTU,,scan63,6,Standard 3DGS,measured,20.75,0.933,0.058
+Sparse views,DTU,,scan63,6,DNGaussian,measured,13.65,0.854,0.141
+Sparse views,DTU,,scan63,6,FSGS,measured,25.47,0.960,0.048
+Sparse views,DTU,,scan63,6,CoR-GS,measured,23.33,0.957,0.041
+Sparse views,DTU,,scan63,6,DropGaussian,measured,25.44,0.962,0.041
+Sparse views,DTU,,scan63,6,Recovered inputs + standard 3DGS,measured,25.76,0.963,0.028
+Sparse views,DTU,,scan63,9,Standard 3DGS,measured,24.70,0.960,0.030
+Sparse views,DTU,,scan63,9,DNGaussian,measured,8.17,0.805,0.214
+Sparse views,DTU,,scan63,9,FSGS,measured,29.19,0.976,0.032
+Sparse views,DTU,,scan63,9,CoR-GS,measured,26.83,0.975,0.023
+Sparse views,DTU,,scan63,9,DropGaussian,measured,28.93,0.979,0.025
+Sparse views,DTU,,scan63,9,Recovered inputs + standard 3DGS,measured,27.83,0.972,0.020
+Sparse views,DTU,,scan82,3,Standard 3DGS,measured,6.95,0.785,0.198
+Sparse views,DTU,,scan82,3,DNGaussian,failed (worst score assigned),6.95,0.785,0.198
+Sparse views,DTU,,scan82,3,FSGS,measured,15.19,0.861,0.124
+Sparse views,DTU,,scan82,3,CoR-GS,measured,13.91,0.883,0.101
+Sparse views,DTU,,scan82,3,DropGaussian,measured,10.86,0.844,0.137
+Sparse views,DTU,,scan82,3,Recovered inputs + standard 3DGS,measured,20.35,0.944,0.047
+Sparse views,DTU,,scan82,6,Standard 3DGS,measured,22.10,0.943,0.045
+Sparse views,DTU,,scan82,6,DNGaussian,measured,9.52,0.834,0.178
+Sparse views,DTU,,scan82,6,FSGS,measured,25.69,0.955,0.059
+Sparse views,DTU,,scan82,6,CoR-GS,measured,21.10,0.949,0.046
+Sparse views,DTU,,scan82,6,DropGaussian,measured,25.67,0.964,0.043
+Sparse views,DTU,,scan82,6,Recovered inputs + standard 3DGS,measured,26.03,0.963,0.028
+Sparse views,DTU,,scan82,9,Standard 3DGS,measured,21.22,0.949,0.040
+Sparse views,DTU,,scan82,9,DNGaussian,measured,8.00,0.820,0.206
+Sparse views,DTU,,scan82,9,FSGS,measured,27.37,0.972,0.040
+Sparse views,DTU,,scan82,9,CoR-GS,measured,24.48,0.970,0.028
+Sparse views,DTU,,scan82,9,DropGaussian,measured,27.06,0.975,0.031
+Sparse views,DTU,,scan82,9,Recovered inputs + standard 3DGS,measured,26.65,0.969,0.022
+Sparse views,DTU,,scan103,3,Standard 3DGS,measured,19.37,0.794,0.196
+Sparse views,DTU,,scan103,3,DNGaussian,failed (worst score assigned),19.08,0.794,0.196
+Sparse views,DTU,,scan103,3,FSGS,measured,19.08,0.836,0.186
+Sparse views,DTU,,scan103,3,CoR-GS,measured,22.34,0.899,0.116
+Sparse views,DTU,,scan103,3,DropGaussian,measured,20.75,0.897,0.129
+Sparse views,DTU,,scan103,3,Recovered inputs + standard 3DGS,measured,26.58,0.928,0.069
+Sparse views,DTU,,scan103,6,Standard 3DGS,measured,25.93,0.920,0.084
+Sparse views,DTU,,scan103,6,DNGaussian,measured,14.65,0.816,0.229
+Sparse views,DTU,,scan103,6,FSGS,measured,27.08,0.949,0.083
+Sparse views,DTU,,scan103,6,CoR-GS,measured,27.89,0.947,0.061
+Sparse views,DTU,,scan103,6,DropGaussian,measured,24.73,0.933,0.084
+Sparse views,DTU,,scan103,6,Recovered inputs + standard 3DGS,measured,29.40,0.950,0.045
+Sparse views,DTU,,scan103,9,Standard 3DGS,measured,28.70,0.948,0.055
+Sparse views,DTU,,scan103,9,DNGaussian,measured,15.51,0.733,0.264
+Sparse views,DTU,,scan103,9,FSGS,measured,30.05,0.964,0.066
+Sparse views,DTU,,scan103,9,CoR-GS,measured,30.31,0.966,0.043
+Sparse views,DTU,,scan103,9,DropGaussian,measured,30.51,0.967,0.057
+Sparse views,DTU,,scan103,9,Recovered inputs + standard 3DGS,measured,29.40,0.952,0.043
+Sparse views,DTU,,scan110,3,Standard 3DGS,failed (worst score assigned),19.09,0.880,0.098
+Sparse views,DTU,,scan110,3,DNGaussian,failed (worst score assigned),19.09,0.880,0.098
+Sparse views,DTU,,scan110,3,FSGS,failed (worst score assigned),19.09,0.880,0.098
+Sparse views,DTU,,scan110,3,CoR-GS,failed (worst score assigned),19.09,0.880,0.098
+Sparse views,DTU,,scan110,3,DropGaussian,failed (worst score assigned),19.09,0.880,0.098
+Sparse views,DTU,,scan110,3,Recovered inputs + standard 3DGS,measured,19.09,0.880,0.098
+Sparse views,DTU,,scan110,6,Standard 3DGS,measured,23.38,0.929,0.071
+Sparse views,DTU,,scan110,6,DNGaussian,failed (worst score assigned),22.47,0.929,0.089
+Sparse views,DTU,,scan110,6,FSGS,measured,23.90,0.941,0.089
+Sparse views,DTU,,scan110,6,CoR-GS,measured,23.77,0.941,0.070
+Sparse views,DTU,,scan110,6,DropGaussian,measured,22.47,0.934,0.089
+Sparse views,DTU,,scan110,6,Recovered inputs + standard 3DGS,measured,24.22,0.943,0.051
+Sparse views,DTU,,scan110,9,Standard 3DGS,measured,25.46,0.953,0.051
+Sparse views,DTU,,scan110,9,DNGaussian,measured,16.87,0.847,0.164
+Sparse views,DTU,,scan110,9,FSGS,measured,26.44,0.964,0.066
+Sparse views,DTU,,scan110,9,CoR-GS,measured,26.68,0.966,0.043
+Sparse views,DTU,,scan110,9,DropGaussian,measured,26.97,0.968,0.055
+Sparse views,DTU,,scan110,9,Recovered inputs + standard 3DGS,measured,26.19,0.959,0.037
+Sparse views,DTU,,scan114,3,Standard 3DGS,measured,20.87,0.854,0.123
+Sparse views,DTU,,scan114,3,DNGaussian,measured,14.59,0.720,0.228
+Sparse views,DTU,,scan114,3,FSGS,measured,19.26,0.847,0.134
+Sparse views,DTU,,scan114,3,CoR-GS,measured,22.91,0.918,0.072
+Sparse views,DTU,,scan114,3,DropGaussian,measured,23.22,0.913,0.084
+Sparse views,DTU,,scan114,3,Recovered inputs + standard 3DGS,measured,24.04,0.921,0.066
+Sparse views,DTU,,scan114,6,Standard 3DGS,measured,26.06,0.931,0.060
+Sparse views,DTU,,scan114,6,DNGaussian,measured,20.37,0.837,0.155
+Sparse views,DTU,,scan114,6,FSGS,measured,26.06,0.943,0.063
+Sparse views,DTU,,scan114,6,CoR-GS,measured,26.68,0.946,0.047
+Sparse views,DTU,,scan114,6,DropGaussian,measured,26.55,0.944,0.055
+Sparse views,DTU,,scan114,6,Recovered inputs + standard 3DGS,measured,26.15,0.940,0.053
+Sparse views,DTU,,scan114,9,Standard 3DGS,measured,25.93,0.942,0.051
+Sparse views,DTU,,scan114,9,DNGaussian,measured,22.86,0.894,0.111
+Sparse views,DTU,,scan114,9,FSGS,measured,27.16,0.957,0.053
+Sparse views,DTU,,scan114,9,CoR-GS,measured,27.87,0.959,0.035
+Sparse views,DTU,,scan114,9,DropGaussian,measured,26.77,0.957,0.045
+Sparse views,DTU,,scan114,9,Recovered inputs + standard 3DGS,measured,26.87,0.946,0.049
+Unknown camera poses,Tanks and Temples,,Ballroom,,COLMAP poses + 3DGS (reference),measured,32.16,0.956,0.038
+Unknown camera poses,Tanks and Temples,,Ballroom,,CF-3DGS,measured,17.30,0.433,0.214
+Unknown camera poses,Tanks and Temples,,Ballroom,,HT-3DGS,measured,17.33,0.434,0.212
+Unknown camera poses,Tanks and Temples,,Ballroom,,MASt3R + 3DGS,measured,20.81,0.622,0.118
+Unknown camera poses,Tanks and Temples,,Ballroom,,3R-GS,measured,23.28,0.734,0.078
+Unknown camera poses,Tanks and Temples,,Ballroom,,Recovered inputs + standard 3DGS,measured,32.76,0.962,0.034
+Unknown camera poses,Tanks and Temples,,Barn,,COLMAP poses + 3DGS (reference),measured,29.44,0.925,0.076
+Unknown camera poses,Tanks and Temples,,Barn,,CF-3DGS,measured,18.84,0.510,0.248
+Unknown camera poses,Tanks and Temples,,Barn,,HT-3DGS,measured,18.47,0.501,0.225
+Unknown camera poses,Tanks and Temples,,Barn,,MASt3R + 3DGS,measured,22.86,0.704,0.119
+Unknown camera poses,Tanks and Temples,,Barn,,3R-GS,measured,24.49,0.732,0.097
+Unknown camera poses,Tanks and Temples,,Barn,,Recovered inputs + standard 3DGS,measured,30.46,0.940,0.054
+Unknown camera poses,Tanks and Temples,,Church,,COLMAP poses + 3DGS (reference),measured,22.12,0.715,0.144
+Unknown camera poses,Tanks and Temples,,Church,,CF-3DGS,measured,15.48,0.403,0.386
+Unknown camera poses,Tanks and Temples,,Church,,HT-3DGS,measured,15.33,0.398,0.393
+Unknown camera poses,Tanks and Temples,,Church,,MASt3R + 3DGS,measured,16.79,0.454,0.310
+Unknown camera poses,Tanks and Temples,,Church,,3R-GS,measured,18.52,0.545,0.250
+Unknown camera poses,Tanks and Temples,,Church,,Recovered inputs + standard 3DGS,measured,22.71,0.767,0.122
+Unknown camera poses,Tanks and Temples,,Family,,COLMAP poses + 3DGS (reference),measured,28.45,0.925,0.113
+Unknown camera poses,Tanks and Temples,,Family,,CF-3DGS,measured,15.40,0.451,0.335
+Unknown camera poses,Tanks and Temples,,Family,,HT-3DGS,measured,16.19,0.444,0.316
+Unknown camera poses,Tanks and Temples,,Family,,MASt3R + 3DGS,measured,19.77,0.584,0.198
+Unknown camera poses,Tanks and Temples,,Family,,3R-GS,measured,20.14,0.590,0.178
+Unknown camera poses,Tanks and Temples,,Family,,Recovered inputs + standard 3DGS,measured,27.42,0.888,0.091
+Unknown camera poses,Tanks and Temples,,Francis,,COLMAP poses + 3DGS (reference),measured,31.51,0.914,0.151
+Unknown camera poses,Tanks and Temples,,Francis,,CF-3DGS,measured,16.44,0.492,0.442
+Unknown camera poses,Tanks and Temples,,Francis,,HT-3DGS,measured,16.91,0.505,0.425
+Unknown camera poses,Tanks and Temples,,Francis,,MASt3R + 3DGS,measured,17.43,0.516,0.402
+Unknown camera poses,Tanks and Temples,,Francis,,3R-GS,measured,23.14,0.679,0.227
+Unknown camera poses,Tanks and Temples,,Francis,,Recovered inputs + standard 3DGS,measured,32.00,0.921,0.134
+Unknown camera poses,Tanks and Temples,,Horse,,COLMAP poses + 3DGS (reference),measured,24.81,0.881,0.153
+Unknown camera poses,Tanks and Temples,,Horse,,CF-3DGS,measured,16.41,0.564,0.270
+Unknown camera poses,Tanks and Temples,,Horse,,HT-3DGS,measured,16.26,0.560,0.282
+Unknown camera poses,Tanks and Temples,,Horse,,MASt3R + 3DGS,measured,15.78,0.555,0.311
+Unknown camera poses,Tanks and Temples,,Horse,,3R-GS,measured,19.21,0.640,0.197
+Unknown camera poses,Tanks and Temples,,Horse,,Recovered inputs + standard 3DGS,measured,23.59,0.869,0.127
+Unknown camera poses,Tanks and Temples,,Ignatius,,COLMAP poses + 3DGS (reference),measured,30.00,0.928,0.079
+Unknown camera poses,Tanks and Temples,,Ignatius,,CF-3DGS,measured,17.54,0.365,0.292
+Unknown camera poses,Tanks and Temples,,Ignatius,,HT-3DGS,measured,17.49,0.362,0.288
+Unknown camera poses,Tanks and Temples,,Ignatius,,MASt3R + 3DGS,measured,20.34,0.546,0.190
+Unknown camera poses,Tanks and Temples,,Ignatius,,3R-GS,measured,20.57,0.545,0.187
+Unknown camera poses,Tanks and Temples,,Ignatius,,Recovered inputs + standard 3DGS,measured,25.87,0.900,0.098
+Unknown camera poses,Tanks and Temples,,Museum,,COLMAP poses + 3DGS (reference),measured,30.49,0.918,0.054
+Unknown camera poses,Tanks and Temples,,Museum,,CF-3DGS,measured,13.94,0.322,0.472
+Unknown camera poses,Tanks and Temples,,Museum,,HT-3DGS,measured,13.92,0.322,0.474
+Unknown camera poses,Tanks and Temples,,Museum,,MASt3R + 3DGS,measured,27.15,0.848,0.064
+Unknown camera poses,Tanks and Temples,,Museum,,3R-GS,measured,27.62,0.841,0.068
+Unknown camera poses,Tanks and Temples,,Museum,,Recovered inputs + standard 3DGS,measured,28.26,0.873,0.058
+Unknown camera poses,CO3D,,106_12648_23157,,COLMAP poses + 3DGS (reference),measured,28.45,0.905,0.122
+Unknown camera poses,CO3D,,106_12648_23157,,CF-3DGS,measured,13.69,0.279,0.564
+Unknown camera poses,CO3D,,106_12648_23157,,HT-3DGS,measured,12.96,0.269,0.573
+Unknown camera poses,CO3D,,106_12648_23157,,MASt3R + 3DGS,measured,23.34,0.697,0.162
+Unknown camera poses,CO3D,,106_12648_23157,,3R-GS,measured,24.31,0.757,0.171
+Unknown camera poses,CO3D,,106_12648_23157,,Recovered inputs + standard 3DGS,measured,26.87,0.865,0.136
+Unknown camera poses,CO3D,,110_13051_23361,,COLMAP poses + 3DGS (reference),measured,33.14,0.945,0.105
+Unknown camera poses,CO3D,,110_13051_23361,,CF-3DGS,measured,13.91,0.424,0.597
+Unknown camera poses,CO3D,,110_13051_23361,,HT-3DGS,measured,15.58,0.450,0.517
+Unknown camera poses,CO3D,,110_13051_23361,,MASt3R + 3DGS,measured,26.09,0.744,0.157
+Unknown camera poses,CO3D,,110_13051_23361,,3R-GS,measured,26.52,0.719,0.160
+Unknown camera poses,CO3D,,110_13051_23361,,Recovered inputs + standard 3DGS,measured,31.40,0.942,0.105
+Unknown camera poses,CO3D,,245_26182_52130,,COLMAP poses + 3DGS (reference),measured,34.44,0.944,0.165
+Unknown camera poses,CO3D,,245_26182_52130,,CF-3DGS,measured,12.10,0.540,0.584
+Unknown camera poses,CO3D,,245_26182_52130,,HT-3DGS,measured,12.17,0.533,0.579
+Unknown camera poses,CO3D,,245_26182_52130,,MASt3R + 3DGS,measured,16.44,0.631,0.437
+Unknown camera poses,CO3D,,245_26182_52130,,3R-GS,measured,22.20,0.747,0.300
+Unknown camera poses,CO3D,,245_26182_52130,,Recovered inputs + standard 3DGS,measured,32.56,0.930,0.159
+Unknown camera poses,CO3D,,34_1403_4393,,COLMAP poses + 3DGS (reference),measured,33.33,0.944,0.133
+Unknown camera poses,CO3D,,34_1403_4393,,CF-3DGS,measured,15.99,0.586,0.450
+Unknown camera poses,CO3D,,34_1403_4393,,HT-3DGS,measured,17.56,0.594,0.406
+Unknown camera poses,CO3D,,34_1403_4393,,MASt3R + 3DGS,measured,31.01,0.897,0.141
+Unknown camera poses,CO3D,,34_1403_4393,,3R-GS,measured,27.12,0.738,0.181
+Unknown camera poses,CO3D,,34_1403_4393,,Recovered inputs + standard 3DGS,measured,31.00,0.896,0.139
+Unknown camera poses,CO3D,,415_57112_110099,,COLMAP poses + 3DGS (reference),measured,32.13,0.924,0.144
+Unknown camera poses,CO3D,,415_57112_110099,,CF-3DGS,measured,14.51,0.470,0.568
+Unknown camera poses,CO3D,,415_57112_110099,,HT-3DGS,measured,14.47,0.480,0.572
+Unknown camera poses,CO3D,,415_57112_110099,,MASt3R + 3DGS,measured,25.74,0.704,0.180
+Unknown camera poses,CO3D,,415_57112_110099,,3R-GS,measured,29.44,0.859,0.150
+Unknown camera poses,CO3D,,415_57112_110099,,Recovered inputs + standard 3DGS,measured,29.43,0.866,0.159
+Unknown camera poses,Mip-NeRF 360,,bicycle,,COLMAP poses + 3DGS (reference),measured,25.10,0.758,0.207
+Unknown camera poses,Mip-NeRF 360,,bicycle,,CF-3DGS,failed (worst score assigned),20.85,0.453,0.263
+Unknown camera poses,Mip-NeRF 360,,bicycle,,HT-3DGS,failed (worst score assigned),20.85,0.453,0.263
+Unknown camera poses,Mip-NeRF 360,,bicycle,,MASt3R + 3DGS,measured,20.85,0.453,0.262
+Unknown camera poses,Mip-NeRF 360,,bicycle,,3R-GS,measured,23.70,0.670,0.263
+Unknown camera poses,Mip-NeRF 360,,bicycle,,Recovered inputs + standard 3DGS,measured,24.60,0.745,0.189
+Unknown camera poses,Mip-NeRF 360,,counter,,COLMAP poses + 3DGS (reference),measured,29.13,0.916,0.179
+Unknown camera poses,Mip-NeRF 360,,counter,,CF-3DGS,failed (worst score assigned),9.75,0.270,0.682
+Unknown camera poses,Mip-NeRF 360,,counter,,HT-3DGS,measured,9.75,0.270,0.682
+Unknown camera poses,Mip-NeRF 360,,counter,,MASt3R + 3DGS,measured,22.72,0.703,0.259
+Unknown camera poses,Mip-NeRF 360,,counter,,3R-GS,measured,27.76,0.876,0.191
+Unknown camera poses,Mip-NeRF 360,,counter,,Recovered inputs + standard 3DGS,measured,29.08,0.914,0.175
+Unknown camera poses,Mip-NeRF 360,,garden,,COLMAP poses + 3DGS (reference),measured,27.57,0.866,0.106
+Unknown camera poses,Mip-NeRF 360,,garden,,CF-3DGS,failed (worst score assigned),18.70,0.299,0.292
+Unknown camera poses,Mip-NeRF 360,,garden,,HT-3DGS,failed (worst score assigned),18.70,0.299,0.292
+Unknown camera poses,Mip-NeRF 360,,garden,,MASt3R + 3DGS,measured,18.70,0.299,0.292
+Unknown camera poses,Mip-NeRF 360,,garden,,3R-GS,measured,19.86,0.367,0.267
+Unknown camera poses,Mip-NeRF 360,,garden,,Recovered inputs + standard 3DGS,measured,27.32,0.863,0.105
+Unknown camera poses,Mip-NeRF 360,,room,,COLMAP poses + 3DGS (reference),measured,31.48,0.923,0.196
+Unknown camera poses,Mip-NeRF 360,,room,,CF-3DGS,failed (worst score assigned),8.62,0.061,0.638
+Unknown camera poses,Mip-NeRF 360,,room,,HT-3DGS,measured,8.62,0.061,0.638
+Unknown camera poses,Mip-NeRF 360,,room,,MASt3R + 3DGS,measured,11.13,0.463,0.609
+Unknown camera poses,Mip-NeRF 360,,room,,3R-GS,measured,11.40,0.508,0.603
+Unknown camera poses,Mip-NeRF 360,,room,,Recovered inputs + standard 3DGS,measured,30.92,0.915,0.194
+Unknown camera poses,DTU,,scan106,,COLMAP poses + 3DGS (reference),measured,34.37,0.951,0.062
+Unknown camera poses,DTU,,scan106,,CF-3DGS,measured,15.05,0.582,0.341
+Unknown camera poses,DTU,,scan106,,HT-3DGS,measured,14.44,0.483,0.380
+Unknown camera poses,DTU,,scan106,,MASt3R + 3DGS,measured,19.79,0.724,0.207
+Unknown camera poses,DTU,,scan106,,3R-GS,measured,21.42,0.747,0.179
+Unknown camera poses,DTU,,scan106,,Recovered inputs + standard 3DGS,measured,33.50,0.943,0.056
+Unknown camera poses,DTU,,scan110,,COLMAP poses + 3DGS (reference),measured,31.93,0.948,0.077
+Unknown camera poses,DTU,,scan110,,CF-3DGS,measured,17.71,0.689,0.276
+Unknown camera poses,DTU,,scan110,,HT-3DGS,measured,17.06,0.613,0.319
+Unknown camera poses,DTU,,scan110,,MASt3R + 3DGS,measured,28.59,0.916,0.068
+Unknown camera poses,DTU,,scan110,,3R-GS,measured,30.81,0.942,0.055
+Unknown camera poses,DTU,,scan110,,Recovered inputs + standard 3DGS,measured,33.02,0.961,0.054
+Unknown camera poses,DTU,,scan69,,COLMAP poses + 3DGS (reference),measured,28.00,0.931,0.085
+Unknown camera poses,DTU,,scan69,,CF-3DGS,measured,16.83,0.508,0.415
+Unknown camera poses,DTU,,scan69,,HT-3DGS,measured,16.71,0.456,0.428
+Unknown camera poses,DTU,,scan69,,MASt3R + 3DGS,measured,25.49,0.861,0.103
+Unknown camera poses,DTU,,scan69,,3R-GS,measured,26.32,0.877,0.097
+Unknown camera poses,DTU,,scan69,,Recovered inputs + standard 3DGS,measured,27.83,0.925,0.080
+Unknown camera poses,DTU,,scan83,,COLMAP poses + 3DGS (reference),measured,32.66,0.942,0.046
+Unknown camera poses,DTU,,scan83,,CF-3DGS,measured,17.70,0.733,0.227
+Unknown camera poses,DTU,,scan83,,HT-3DGS,measured,19.25,0.754,0.224
+Unknown camera poses,DTU,,scan83,,MASt3R + 3DGS,measured,26.59,0.890,0.091
+Unknown camera poses,DTU,,scan83,,3R-GS,measured,25.01,0.881,0.113
+Unknown camera poses,DTU,,scan83,,Recovered inputs + standard 3DGS,measured,34.22,0.950,0.041
+Temporary occlusions,RobustNeRF,,android,,Standard 3DGS,measured,24.09,0.825,0.155
+Temporary occlusions,RobustNeRF,,android,,SpotLessSplats,measured,24.67,0.843,0.145
+Temporary occlusions,RobustNeRF,,android,,WildGaussians,measured,25.27,0.850,0.146
+Temporary occlusions,RobustNeRF,,android,,DeSplat,measured,24.98,0.851,0.130
+Temporary occlusions,RobustNeRF,,android,,RobustSplat,measured,25.49,0.865,0.110
+Temporary occlusions,RobustNeRF,,android,,Recovered inputs + standard 3DGS,measured,25.11,0.849,0.120
+Temporary occlusions,RobustNeRF,,crab1,,Standard 3DGS,measured,30.95,0.954,0.115
+Temporary occlusions,RobustNeRF,,crab1,,SpotLessSplats,measured,33.10,0.958,0.122
+Temporary occlusions,RobustNeRF,,crab1,,WildGaussians,measured,31.56,0.950,0.133
+Temporary occlusions,RobustNeRF,,crab1,,DeSplat,measured,36.28,0.968,0.079
+Temporary occlusions,RobustNeRF,,crab1,,RobustSplat,measured,36.81,0.969,0.104
+Temporary occlusions,RobustNeRF,,crab1,,Recovered inputs + standard 3DGS,measured,34.99,0.970,0.062
+Temporary occlusions,RobustNeRF,,crab2,,Standard 3DGS,measured,30.17,0.915,0.175
+Temporary occlusions,RobustNeRF,,crab2,,SpotLessSplats,measured,33.90,0.949,0.143
+Temporary occlusions,RobustNeRF,,crab2,,WildGaussians,measured,30.00,0.920,0.182
+Temporary occlusions,RobustNeRF,,crab2,,DeSplat,measured,35.03,0.954,0.103
+Temporary occlusions,RobustNeRF,,crab2,,RobustSplat,measured,34.94,0.956,0.134
+Temporary occlusions,RobustNeRF,,crab2,,Recovered inputs + standard 3DGS,measured,34.04,0.954,0.092
+Temporary occlusions,RobustNeRF,,statue,,Standard 3DGS,measured,20.88,0.820,0.187
+Temporary occlusions,RobustNeRF,,statue,,SpotLessSplats,measured,22.83,0.846,0.175
+Temporary occlusions,RobustNeRF,,statue,,WildGaussians,measured,22.86,0.862,0.149
+Temporary occlusions,RobustNeRF,,statue,,DeSplat,measured,23.51,0.875,0.123
+Temporary occlusions,RobustNeRF,,statue,,RobustSplat,measured,23.44,0.880,0.117
+Temporary occlusions,RobustNeRF,,statue,,Recovered inputs + standard 3DGS,measured,22.46,0.858,0.133
+Temporary occlusions,RobustNeRF,,yoda,,Standard 3DGS,measured,29.77,0.912,0.173
+Temporary occlusions,RobustNeRF,,yoda,,SpotLessSplats,measured,34.01,0.944,0.152
+Temporary occlusions,RobustNeRF,,yoda,,WildGaussians,measured,31.31,0.932,0.168
+Temporary occlusions,RobustNeRF,,yoda,,DeSplat,measured,35.38,0.957,0.095
+Temporary occlusions,RobustNeRF,,yoda,,RobustSplat,measured,35.58,0.960,0.121
+Temporary occlusions,RobustNeRF,,yoda,,Recovered inputs + standard 3DGS,measured,34.09,0.955,0.080
+Temporary occlusions,On-the-go,,corner,,Standard 3DGS,measured,21.05,0.739,0.273
+Temporary occlusions,On-the-go,,corner,,SpotLessSplats,measured,24.29,0.831,0.214
+Temporary occlusions,On-the-go,,corner,,WildGaussians,measured,24.65,0.843,0.190
+Temporary occlusions,On-the-go,,corner,,DeSplat,measured,25.44,0.858,0.151
+Temporary occlusions,On-the-go,,corner,,RobustSplat,measured,25.69,0.871,0.158
+Temporary occlusions,On-the-go,,corner,,Recovered inputs + standard 3DGS,measured,24.95,0.861,0.136
+Temporary occlusions,On-the-go,,fountain,,Standard 3DGS,measured,20.36,0.681,0.234
+Temporary occlusions,On-the-go,,fountain,,SpotLessSplats,measured,21.71,0.683,0.269
+Temporary occlusions,On-the-go,,fountain,,WildGaussians,measured,21.27,0.693,0.247
+Temporary occlusions,On-the-go,,fountain,,DeSplat,measured,21.36,0.713,0.211
+Temporary occlusions,On-the-go,,fountain,,RobustSplat,measured,21.83,0.729,0.200
+Temporary occlusions,On-the-go,,fountain,,Recovered inputs + standard 3DGS,measured,21.46,0.693,0.218
+Temporary occlusions,On-the-go,,mountain,,Standard 3DGS,measured,18.81,0.660,0.270
+Temporary occlusions,On-the-go,,mountain,,SpotLessSplats,measured,21.30,0.691,0.284
+Temporary occlusions,On-the-go,,mountain,,WildGaussians,measured,21.06,0.707,0.278
+Temporary occlusions,On-the-go,,mountain,,DeSplat,measured,20.94,0.714,0.216
+Temporary occlusions,On-the-go,,mountain,,RobustSplat,measured,21.35,0.723,0.226
+Temporary occlusions,On-the-go,,mountain,,Recovered inputs + standard 3DGS,measured,21.33,0.703,0.220
+Temporary occlusions,On-the-go,,patio,,Standard 3DGS,measured,16.78,0.692,0.261
+Temporary occlusions,On-the-go,,patio,,SpotLessSplats,measured,22.19,0.819,0.171
+Temporary occlusions,On-the-go,,patio,,WildGaussians,measured,21.52,0.816,0.171
+Temporary occlusions,On-the-go,,patio,,DeSplat,measured,18.62,0.782,0.186
+Temporary occlusions,On-the-go,,patio,,RobustSplat,measured,22.08,0.840,0.140
+Temporary occlusions,On-the-go,,patio,,Recovered inputs + standard 3DGS,measured,21.25,0.826,0.134
+Temporary occlusions,On-the-go,,patio_high,,Standard 3DGS,measured,16.57,0.583,0.387
+Temporary occlusions,On-the-go,,patio_high,,SpotLessSplats,measured,21.08,0.732,0.268
+Temporary occlusions,On-the-go,,patio_high,,WildGaussians,measured,22.09,0.763,0.223
+Temporary occlusions,On-the-go,,patio_high,,DeSplat,measured,21.96,0.789,0.189
+Temporary occlusions,On-the-go,,patio_high,,RobustSplat,measured,21.89,0.793,0.190
+Temporary occlusions,On-the-go,,patio_high,,Recovered inputs + standard 3DGS,measured,22.32,0.794,0.177
+Temporary occlusions,On-the-go,,spot,,Standard 3DGS,measured,16.52,0.608,0.472
+Temporary occlusions,On-the-go,,spot,,SpotLessSplats,measured,21.57,0.695,0.398
+Temporary occlusions,On-the-go,,spot,,WildGaussians,measured,23.97,0.805,0.218
+Temporary occlusions,On-the-go,,spot,,DeSplat,measured,25.60,0.844,0.165
+Temporary occlusions,On-the-go,,spot,,RobustSplat,measured,25.19,0.853,0.161
+Temporary occlusions,On-the-go,,spot,,Recovered inputs + standard 3DGS,measured,24.91,0.846,0.140
+Temporary occlusions,RealX3D,,Chocolate,,Standard 3DGS,measured,20.35,0.639,0.261
+Temporary occlusions,RealX3D,,Chocolate,,SpotLessSplats,measured,22.42,0.674,0.281
+Temporary occlusions,RealX3D,,Chocolate,,WildGaussians,measured,21.40,0.664,0.291
+Temporary occlusions,RealX3D,,Chocolate,,DeSplat,measured,22.43,0.670,0.231
+Temporary occlusions,RealX3D,,Chocolate,,RobustSplat,measured,22.36,0.675,0.241
+Temporary occlusions,RealX3D,,Chocolate,,Recovered inputs + standard 3DGS,measured,22.05,0.657,0.218
+Temporary occlusions,RealX3D,,Cupcake,,Standard 3DGS,measured,21.77,0.889,0.156
+Temporary occlusions,RealX3D,,Cupcake,,SpotLessSplats,measured,30.28,0.934,0.127
+Temporary occlusions,RealX3D,,Cupcake,,WildGaussians,measured,27.45,0.924,0.133
+Temporary occlusions,RealX3D,,Cupcake,,DeSplat,measured,30.44,0.944,0.095
+Temporary occlusions,RealX3D,,Cupcake,,RobustSplat,measured,29.30,0.941,0.108
+Temporary occlusions,RealX3D,,Cupcake,,Recovered inputs + standard 3DGS,measured,30.09,0.945,0.075
+Temporary occlusions,RealX3D,,GearWorks,,Standard 3DGS,measured,17.09,0.758,0.277
+Temporary occlusions,RealX3D,,GearWorks,,SpotLessSplats,measured,17.51,0.770,0.322
+Temporary occlusions,RealX3D,,GearWorks,,WildGaussians,measured,19.73,0.814,0.258
+Temporary occlusions,RealX3D,,GearWorks,,DeSplat,measured,20.01,0.828,0.218
+Temporary occlusions,RealX3D,,GearWorks,,RobustSplat,measured,17.66,0.800,0.261
+Temporary occlusions,RealX3D,,GearWorks,,Recovered inputs + standard 3DGS,measured,19.42,0.804,0.208
+Temporary occlusions,RealX3D,,Laboratory,,Standard 3DGS,measured,16.86,0.755,0.274
+Temporary occlusions,RealX3D,,Laboratory,,SpotLessSplats,measured,27.98,0.885,0.182
+Temporary occlusions,RealX3D,,Laboratory,,WildGaussians,measured,24.76,0.870,0.181
+Temporary occlusions,RealX3D,,Laboratory,,DeSplat,measured,28.96,0.908,0.124
+Temporary occlusions,RealX3D,,Laboratory,,RobustSplat,measured,29.16,0.901,0.149
+Temporary occlusions,RealX3D,,Laboratory,,Recovered inputs + standard 3DGS,measured,27.81,0.899,0.117
+Temporary occlusions,RealX3D,,Limon,,Standard 3DGS,measured,14.68,0.573,0.431
+Temporary occlusions,RealX3D,,Limon,,SpotLessSplats,measured,19.88,0.672,0.360
+Temporary occlusions,RealX3D,,Limon,,WildGaussians,measured,20.88,0.692,0.291
+Temporary occlusions,RealX3D,,Limon,,DeSplat,measured,22.18,0.708,0.247
+Temporary occlusions,RealX3D,,Limon,,RobustSplat,measured,21.39,0.695,0.270
+Temporary occlusions,RealX3D,,Limon,,Recovered inputs + standard 3DGS,measured,21.55,0.669,0.249
+Temporary occlusions,RealX3D,,MilkCookie,,Standard 3DGS,measured,24.71,0.903,0.147
+Temporary occlusions,RealX3D,,MilkCookie,,SpotLessSplats,measured,24.32,0.894,0.210
+Temporary occlusions,RealX3D,,MilkCookie,,WildGaussians,measured,22.16,0.885,0.184
+Temporary occlusions,RealX3D,,MilkCookie,,DeSplat,measured,23.17,0.907,0.141
+Temporary occlusions,RealX3D,,MilkCookie,,RobustSplat,measured,26.91,0.933,0.124
+Temporary occlusions,RealX3D,,MilkCookie,,Recovered inputs + standard 3DGS,measured,23.35,0.904,0.133
+Temporary occlusions,RealX3D,,Popcorn,,Standard 3DGS,measured,25.48,0.870,0.144
+Temporary occlusions,RealX3D,,Popcorn,,SpotLessSplats,measured,27.91,0.879,0.168
+Temporary occlusions,RealX3D,,Popcorn,,WildGaussians,measured,26.54,0.866,0.181
+Temporary occlusions,RealX3D,,Popcorn,,DeSplat,measured,28.00,0.893,0.128
+Temporary occlusions,RealX3D,,Popcorn,,RobustSplat,measured,28.52,0.896,0.142
+Temporary occlusions,RealX3D,,Popcorn,,Recovered inputs + standard 3DGS,measured,27.68,0.897,0.095
+Temporary occlusions,RealX3D,,Ujikintoki,,Standard 3DGS,measured,23.50,0.850,0.259
+Temporary occlusions,RealX3D,,Ujikintoki,,SpotLessSplats,measured,31.72,0.893,0.267
+Temporary occlusions,RealX3D,,Ujikintoki,,WildGaussians,measured,26.81,0.876,0.282
+Temporary occlusions,RealX3D,,Ujikintoki,,DeSplat,measured,31.28,0.908,0.195
+Temporary occlusions,RealX3D,,Ujikintoki,,RobustSplat,measured,31.89,0.904,0.235
+Temporary occlusions,RealX3D,,Ujikintoki,,Recovered inputs + standard 3DGS,measured,30.48,0.911,0.129
+Poor exposure,LOM,low light,bike,,Standard 3DGS,measured,6.39,0.077,0.533
+Poor exposure,LOM,low light,bike,,Luminance-GS,measured,17.70,0.775,0.365
+Poor exposure,LOM,low light,bike,,LITA-GS,measured,10.96,0.561,0.629
+Poor exposure,LOM,low light,bike,,LL-Gaussian,measured,19.45,0.801,0.330
+Poor exposure,LOM,low light,bike,,Aleth-NeRF,not evaluated,,,
+Poor exposure,LOM,low light,bike,,Recovered inputs + standard 3DGS,measured,27.30,0.861,0.222
+Poor exposure,LOM,low light,buu,,Standard 3DGS,measured,7.51,0.294,0.406
+Poor exposure,LOM,low light,buu,,Luminance-GS,measured,21.96,0.925,0.160
+Poor exposure,LOM,low light,buu,,LITA-GS,measured,20.61,0.901,0.203
+Poor exposure,LOM,low light,buu,,LL-Gaussian,measured,18.04,0.844,0.188
+Poor exposure,LOM,low light,buu,,Aleth-NeRF,not evaluated,,,
+Poor exposure,LOM,low light,buu,,Recovered inputs + standard 3DGS,measured,22.84,0.913,0.169
+Poor exposure,LOM,low light,chair,,Standard 3DGS,measured,6.06,0.150,0.624
+Poor exposure,LOM,low light,chair,,Luminance-GS,measured,18.52,0.858,0.319
+Poor exposure,LOM,low light,chair,,LITA-GS,measured,20.95,0.860,0.295
+Poor exposure,LOM,low light,chair,,LL-Gaussian,measured,18.40,0.834,0.325
+Poor exposure,LOM,low light,chair,,Aleth-NeRF,not evaluated,,,
+Poor exposure,LOM,low light,chair,,Recovered inputs + standard 3DGS,measured,24.24,0.906,0.253
+Poor exposure,LOM,low light,shrub,,Standard 3DGS,measured,8.18,0.046,0.577
+Poor exposure,LOM,low light,shrub,,Luminance-GS,measured,14.32,0.671,0.284
+Poor exposure,LOM,low light,shrub,,LITA-GS,measured,18.33,0.650,0.383
+Poor exposure,LOM,low light,shrub,,LL-Gaussian,measured,18.28,0.675,0.286
+Poor exposure,LOM,low light,shrub,,Aleth-NeRF,not evaluated,,,
+Poor exposure,LOM,low light,shrub,,Recovered inputs + standard 3DGS,measured,20.77,0.754,0.233
+Poor exposure,LOM,low light,sofa,,Standard 3DGS,measured,6.29,0.208,0.566
+Poor exposure,LOM,low light,sofa,,Luminance-GS,measured,23.22,0.903,0.292
+Poor exposure,LOM,low light,sofa,,LITA-GS,measured,18.39,0.862,0.318
+Poor exposure,LOM,low light,sofa,,LL-Gaussian,measured,17.34,0.839,0.357
+Poor exposure,LOM,low light,sofa,,Aleth-NeRF,not evaluated,,,
+Poor exposure,LOM,low light,sofa,,Recovered inputs + standard 3DGS,measured,23.74,0.923,0.249
+Poor exposure,RealX3D,low light,BlueHawaii,,Standard 3DGS,measured,7.49,0.059,0.708
+Poor exposure,RealX3D,low light,BlueHawaii,,Luminance-GS,measured,12.15,0.589,0.516
+Poor exposure,RealX3D,low light,BlueHawaii,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,BlueHawaii,,LL-Gaussian,measured,17.35,0.554,0.544
+Poor exposure,RealX3D,low light,BlueHawaii,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,BlueHawaii,,Recovered inputs + standard 3DGS,measured,18.00,0.723,0.402
+Poor exposure,RealX3D,low light,Chocolate,,Standard 3DGS,measured,7.89,0.091,0.667
+Poor exposure,RealX3D,low light,Chocolate,,Luminance-GS,measured,13.36,0.252,0.577
+Poor exposure,RealX3D,low light,Chocolate,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,Chocolate,,LL-Gaussian,measured,16.52,0.405,0.602
+Poor exposure,RealX3D,low light,Chocolate,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,Chocolate,,Recovered inputs + standard 3DGS,measured,17.16,0.537,0.448
+Poor exposure,RealX3D,low light,Cupcake,,Standard 3DGS,measured,4.43,0.069,0.667
+Poor exposure,RealX3D,low light,Cupcake,,Luminance-GS,measured,19.00,0.799,0.284
+Poor exposure,RealX3D,low light,Cupcake,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,Cupcake,,LL-Gaussian,measured,11.62,0.563,0.327
+Poor exposure,RealX3D,low light,Cupcake,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,Cupcake,,Recovered inputs + standard 3DGS,measured,15.34,0.732,0.212
+Poor exposure,RealX3D,low light,GearWorks,,Standard 3DGS,measured,6.90,0.075,0.636
+Poor exposure,RealX3D,low light,GearWorks,,Luminance-GS,measured,8.09,0.495,0.554
+Poor exposure,RealX3D,low light,GearWorks,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,GearWorks,,LL-Gaussian,measured,10.15,0.279,0.539
+Poor exposure,RealX3D,low light,GearWorks,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,GearWorks,,Recovered inputs + standard 3DGS,measured,16.34,0.688,0.407
+Poor exposure,RealX3D,low light,Laboratory,,Standard 3DGS,measured,7.61,0.044,0.548
+Poor exposure,RealX3D,low light,Laboratory,,Luminance-GS,measured,10.37,0.150,0.513
+Poor exposure,RealX3D,low light,Laboratory,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,Laboratory,,LL-Gaussian,measured,15.73,0.430,0.507
+Poor exposure,RealX3D,low light,Laboratory,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,Laboratory,,Recovered inputs + standard 3DGS,measured,17.99,0.746,0.353
+Poor exposure,RealX3D,low light,MilkCookie,,Standard 3DGS,measured,6.20,0.056,0.606
+Poor exposure,RealX3D,low light,MilkCookie,,Luminance-GS,measured,16.45,0.619,0.501
+Poor exposure,RealX3D,low light,MilkCookie,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,MilkCookie,,LL-Gaussian,measured,10.37,0.394,0.511
+Poor exposure,RealX3D,low light,MilkCookie,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,MilkCookie,,Recovered inputs + standard 3DGS,measured,16.62,0.718,0.352
+Poor exposure,RealX3D,low light,Popcorn,,Standard 3DGS,measured,7.47,0.064,0.715
+Poor exposure,RealX3D,low light,Popcorn,,Luminance-GS,measured,13.73,0.230,0.440
+Poor exposure,RealX3D,low light,Popcorn,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,Popcorn,,LL-Gaussian,measured,14.36,0.399,0.559
+Poor exposure,RealX3D,low light,Popcorn,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,Popcorn,,Recovered inputs + standard 3DGS,measured,18.05,0.646,0.345
+Poor exposure,RealX3D,low light,Sculpture,,Standard 3DGS,measured,6.06,0.027,0.722
+Poor exposure,RealX3D,low light,Sculpture,,Luminance-GS,measured,12.86,0.337,0.528
+Poor exposure,RealX3D,low light,Sculpture,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,Sculpture,,LL-Gaussian,measured,11.40,0.213,0.650
+Poor exposure,RealX3D,low light,Sculpture,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,Sculpture,,Recovered inputs + standard 3DGS,measured,16.69,0.540,0.414
+Poor exposure,RealX3D,low light,Ujikintoki,,Standard 3DGS,measured,6.24,0.065,0.810
+Poor exposure,RealX3D,low light,Ujikintoki,,Luminance-GS,measured,10.77,0.615,0.564
+Poor exposure,RealX3D,low light,Ujikintoki,,LITA-GS,not evaluated,,,
+Poor exposure,RealX3D,low light,Ujikintoki,,LL-Gaussian,measured,17.44,0.583,0.436
+Poor exposure,RealX3D,low light,Ujikintoki,,Aleth-NeRF,not evaluated,,,
+Poor exposure,RealX3D,low light,Ujikintoki,,Recovered inputs + standard 3DGS,measured,19.78,0.711,0.389
+Poor exposure,LOM,over-exposure,bike,,Standard 3DGS,measured,9.63,0.736,0.265
+Poor exposure,LOM,over-exposure,bike,,Luminance-GS,measured,24.26,0.872,0.142
+Poor exposure,LOM,over-exposure,bike,,LITA-GS,not evaluated,,,
+Poor exposure,LOM,over-exposure,bike,,LL-Gaussian,not evaluated,,,
+Poor exposure,LOM,over-exposure,bike,,Aleth-NeRF,measured,21.26,0.836,0.291
+Poor exposure,LOM,over-exposure,bike,,Recovered inputs + standard 3DGS,measured,26.58,0.901,0.093
+Poor exposure,LOM,over-exposure,chair,,Standard 3DGS,measured,11.12,0.803,0.256
+Poor exposure,LOM,over-exposure,chair,,Luminance-GS,measured,21.90,0.851,0.180
+Poor exposure,LOM,over-exposure,chair,,LITA-GS,not evaluated,,,
+Poor exposure,LOM,over-exposure,chair,,LL-Gaussian,not evaluated,,,
+Poor exposure,LOM,over-exposure,chair,,Aleth-NeRF,measured,20.05,0.884,0.304
+Poor exposure,LOM,over-exposure,chair,,Recovered inputs + standard 3DGS,measured,23.35,0.897,0.146
+Poor exposure,LOM,over-exposure,shrub,,Standard 3DGS,measured,10.34,0.660,0.205
+Poor exposure,LOM,over-exposure,shrub,,Luminance-GS,measured,16.37,0.806,0.151
+Poor exposure,LOM,over-exposure,shrub,,LITA-GS,not evaluated,,,
+Poor exposure,LOM,over-exposure,shrub,,LL-Gaussian,not evaluated,,,
+Poor exposure,LOM,over-exposure,shrub,,Aleth-NeRF,measured,17.06,0.644,0.338
+Poor exposure,LOM,over-exposure,shrub,,Recovered inputs + standard 3DGS,measured,21.99,0.867,0.125
