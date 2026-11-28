@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A benchmark and controlled component analysis of 3D Gaussian Splatting under sparse views, unknown poses, temporary occlusions and poor exposure.">
+  <title>Rethinking 3DGS for Degraded Inputs in the Era of Foundation Models</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="analysis.css">
+  <script defer src="benchmark-data.js"></script>
+  <script defer src="study.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+<a class="skip" href="#abstract">Skip to abstract</a>
+<main id="overview">
+  <header class="paper-head">
+    <h1>Rethinking 3DGS for <em>Degraded Inputs</em><br class="title-break"> in the Era of Foundation Models</h1>
+    <p class="authors"><span>Xingyu Meng<sup>1,*</sup></span><span>Fei Yu<sup>1,2,*</sup></span><span>Minyi Liu<sup>1</sup></span><span>Haisen Zhao<sup>1</sup></span><span>Qiong Zeng<sup>1</sup></span><span>Wenzheng Chen<sup>2</sup></span></p>
+    <p class="institutions"><span><sup>1</sup> Shandong University</span><span><sup>2</sup> Peking University</span></p>
+    <p class="equal">* Equal contribution</p>
+    <nav class="resources" aria-label="Paper resources"><a href="assets/paper.pdf" target="_blank" rel="noopener">Paper (PDF)</a><span aria-hidden="true">·</span><a href="assets/per-scene-results.csv" download>Results (CSV)</a><span aria-hidden="true">·</span><a href="#cite">BibTeX</a></nav>
+  </header>
+
+  <section id="viewer" class="teaser" aria-label="Native and recovered input reconstructions">
+    <div class="gallery">
+      <figure class="scene">
+        <figcaption><strong>Sparse views</strong><span>DTU · Scan 38</span></figcaption>
+        <div class="compare-image">
+          <img src="assets/scan38-ours.jpg" alt="Recovered inputs, rendering stone blocks stacked on wooden slats." width="400" height="300">
+          <img class="native-image" src="assets/scan38-vanilla.jpg" alt="Native inputs, rendering the same view." width="400" height="300">
+          <div class="divider" aria-hidden="true"><span>‹ ›</span></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Sparse views, portion showing native inputs" aria-describedby="teaser-note">
+        </div>
+      </figure>
+      <figure class="scene">
+        <figcaption><strong>Unknown camera poses</strong><span>Mip-NeRF 360 · Room</span></figcaption>
+        <div class="compare-image">
+          <img src="assets/room-ours.jpg" alt="Recovered inputs, rendering an armchair and footstool in a living room." width="1200" height="799">
+          <img class="native-image" src="assets/room-vanilla.jpg" alt="Native inputs, rendering the same view." width="1200" height="799">
+          <div class="divider" aria-hidden="true"><span>‹ ›</span></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Unknown camera poses, portion showing native inputs" aria-describedby="teaser-note">
+        </div>
+      </figure>
+      <figure class="scene">
+        <figcaption><strong>Temporary occlusions</strong><span>On-the-go · Patio high</span></figcaption>
+        <div class="compare-image">
+          <img src="assets/patio-ours.jpg" alt="Recovered inputs, rendering a painted kiosk in a courtyard." width="504" height="378">
+          <img class="native-image" src="assets/patio-vanilla.jpg" alt="Native inputs, rendering the same view." width="504" height="378">
+          <div class="divider" aria-hidden="true"><span>‹ ›</span></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Temporary occlusions, portion showing native inputs" aria-describedby="teaser-note">
+        </div>
+      </figure>
+      <figure class="scene">
+        <figcaption><strong>Poor exposure</strong><span>RealX3D · Cupcake</span></figcaption>
+        <div class="compare-image">
+          <img src="assets/cupcake-ours.jpg" alt="Recovered inputs, rendering chairs and a table in a room decorated for the holidays." width="1200" height="796">
+          <img class="native-image" src="assets/cupcake-vanilla.jpg" alt="Native inputs, rendering the same view." width="1200" height="796">
+          <div class="divider" aria-hidden="true"><span>‹ ›</span></div>
+          <input type="range" min="0" max="100" value="50" aria-label="Poor exposure, portion showing native inputs" aria-describedby="teaser-note">
+        </div>
+      </figure>
+    </div>
+    <p id="teaser-note" class="caption"><strong>Input recovery with standard 3DGS.</strong> The left side of each image uses native inputs and the right uses recovered inputs, rendered from the same held-out camera. Drag a divider to compare. For Room, the native baseline uses MASt3R cameras and points.</p>
+    <details class="references"><summary>Ground-truth views</summary><div class="reference-gallery"><figure><img loading="lazy" src="assets/scan38-gt.jpg" width="400" height="300" alt="Ground-truth photograph of stone blocks stacked on wooden slats"><figcaption>DTU · Scan 38</figcaption></figure>
+<figure><img loading="lazy" src="assets/room-gt.jpg" width="1200" height="799" alt="Ground-truth photograph of an armchair and footstool in a living room"><figcaption>Mip-NeRF 360 · Room</figcaption></figure>
+<figure><img loading="lazy" src="assets/patio-gt.jpg" width="504" height="378" alt="Ground-truth photograph of a painted kiosk in a courtyard"><figcaption>On-the-go · Patio high</figcaption></figure>
+<figure><img loading="lazy" src="assets/cupcake-gt.jpg" width="1200" height="796" alt="Ground-truth photograph of chairs and a table in a room decorated for the holidays"><figcaption>RealX3D · Cupcake</figcaption></figure></div></details>
+  </section>
+
+  <section id="abstract" class="section reading">
+    <h2>Abstract</h2>
+    <p>3D Gaussian Splatting (3DGS) enables high-quality 3D reconstruction, but often struggles with degraded inputs, such as sparse views, unknown camera poses, or corrupted images. To handle these problems, many methods add depth guidance, camera refinement, or mechanisms for handling unreliable image regions during 3DGS training. However, recent vision foundation models can now recover much of the missing or unreliable information before 3DGS training, raising the question of whether these additional components are still needed.</p>
+    <p>To investigate this question, we use pretrained vision models to improve the inputs, then compare standard 3DGS with task-specific methods on both the original and improved inputs. The PSNR gain of task-specific methods over standard 3DGS shrinks in 338 of 394 matched comparisons (86%). On improved inputs, this gain turns negative on average for unknown camera poses and poor exposure. Why do some components still help while others hurt?</p>
+    <p>Controlled experiments show that, as the inputs improve, errors that arise during 3DGS training can limit further gains. Early rendering errors can drive pose or exposure updates that disturb already accurate cameras or restored images. Some gains that persist after input recovery can be traced to common 3DGS fitting problems, including floating Gaussians and inconsistent colors across views. These findings motivate training methods that preserve accurate inputs and address the remaining errors in Gaussian fitting.</p>
+  </section>
+
+  <section id="benchmark" class="section benchmark">
+    <h2>Benchmark</h2>
+    <div class="reading">
+      <p id="method">After input recovery, <strong>standard 3DGS reconstructed all 148 test cases</strong> across 10 datasets. On held-out views, it beat the best task-specific result on the original inputs in <strong>63 of 146 cases (43%) for pixel accuracy</strong> (higher PSNR) and <strong>101 of 146 (69%) for perceptual similarity</strong> (lower LPIPS).</p>
+      <p>We took the best task-specific score separately for each scene, training-view count and metric. In two three-view DTU cases, standard 3DGS completed reconstruction after recovery and every task-specific method failed on the original inputs. That leaves 146 cases for the quality comparison.</p>
+      <p><strong>How much do specialized methods add when both sides get the same inputs?</strong> We ran each method alongside standard 3DGS twice, first on the original inputs and then on the same recovered inputs. The table shows how its average PSNR advantage changed.</p>
+    </div>
+    <table class="scores summary-table" id="results">
+      <caption>Mean PSNR gain of task-specific methods over standard 3DGS</caption>
+      <thead><tr><th scope="col">Task</th><th scope="col" class="shared-input">Shared recovered input</th><th scope="col">Native <small>(dB)</small></th><th scope="col">Recovered <small>(dB)</small></th><th scope="col">Gain shrank</th></tr></thead>
+      <tbody>
+          <tr><th scope="row">Sparse views</th><td class="shared-input">Dense points</td><td>+2.57</td><td>+0.78</td><td>214 / 261</td></tr>
+          <tr><th scope="row">Unknown camera poses</th><td class="shared-input">Cameras and points</td><td>+1.69</td><td>−0.89</td><td>18 / 21</td></tr>
+          <tr><th scope="row">Temporary occlusions</th><td class="shared-input">Static masks</td><td>+3.99</td><td>+0.61</td><td>70 / 76</td></tr>
+          <tr><th scope="row">Poor exposure</th><td class="shared-input">Restored images</td><td>+9.11</td><td>−1.38</td><td>36 / 36</td></tr>
+      </tbody>
+    </table>
+    <p class="caption">Each test case can contribute several comparisons, one per specialized method with valid results on both original and recovered inputs. The gain shrank in <strong>338 of 394 matched comparisons (86%)</strong>. Positive values favor the specialized method. The average gain turns negative for unknown poses and poor exposure.</p>
+    <details id="scene-results" class="explorer">
+      <summary>Per-scene results for all 148 configurations</summary>
+      <div class="explorer-inner">
+        <p>Held-out PSNR, SSIM and LPIPS for each scene and training configuration. Standard 3DGS uses recovered inputs in the highlighted row. <a href="assets/per-scene-results.csv" download>Download the full CSV</a>.</p>
+        <div class="filters"><label>Task<select id="bench-task"></select></label><label>Dataset<select id="bench-dataset"></select></label><label>Scene and setting<select id="bench-case"></select></label></div>
+        <table class="scores case-table"><caption class="sr" id="bench-caption"></caption><thead><tr><th scope="col">Method</th><th scope="col">PSNR ↑ <small>(dB)</small></th><th scope="col">SSIM ↑</th><th scope="col">LPIPS ↓</th></tr></thead><tbody id="bench-scores"></tbody></table>
+        <p id="bench-flags" class="caption"></p><span id="bench-status" class="sr" role="status"></span>
+      </div>
+    </details>
+  </section>
+
+  <div class="section analysis-wrap">
+<section id="analysis" class="component-study" aria-labelledby="analysis-title">
+  <header class="component-intro">
+    <h2 id="analysis-title">Which training components still help after input recovery?</h2>
+    <p>Once cameras and exposure are accurate, early training updates can move cameras away from their correct poses or wash out detail in restored images. With sparse views or temporary occlusions, overfitting, floating Gaussians and color differences between views can still limit reconstruction quality. We tested these effects by changing one component at a time in the same 3DGS trainer.</p>
+  </header>
+
+  <article class="component-row" aria-labelledby="analysis-sparse">
+    <div class="component-copy">
+      <h3 id="analysis-sparse">Sparse views</h3>
+      <p>With only three training views, a depth prior helps fill gaps in a sparse point cloud. Dense initialization with VGGT-Ω already covers the training pixels, cutting the gain from depth supervision by more than half on both LLFF and DTU. On LLFF, Gaussian dropout now helps by limiting overfitting to those three views.</p>
+    </div>
+    <figure class="component-evidence">
+      <table class="component-sparse-table">
+        <caption>PSNR gain from adding each component (dB)</caption>
+        <thead><tr><th scope="col">Component / dataset</th><th scope="col">MVS points</th><th scope="col">VGGT-Ω points</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Depth loss · LLFF</th><td>+0.70</td><td>+0.30</td></tr>
+          <tr><th scope="row">Depth loss · DTU</th><td>+2.16</td><td>+0.63</td></tr>
+          <tr><th scope="row">Dropout · LLFF</th><td>−1.41</td><td>+0.51</td></tr>
+        </tbody>
+      </table>
+      <figcaption>Four scenes per dataset, three training views per scene. Each gain is measured against the same initialization without that component.</figcaption>
+    </figure>
+  </article>
+
+  <article class="component-row" aria-labelledby="analysis-poses">
+    <div class="component-copy">
+      <h3 id="analysis-poses">Unknown camera poses</h3>
+      <p>Joint pose optimization corrects coarse camera estimates. Once bundle adjustment gives accurate cameras, early updates can overshoot the small remaining error even when the gradient points in the right direction. Across six scenes, refinement changes test PSNR by −0.74 dB at 0.052° initial error and +5.87 dB at 0.497°.</p>
+    </div>
+    <figure class="component-evidence">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="component-pose-plot-title component-pose-plot-desc" width="381.6pt" height="177.12pt" viewBox="0 0 381.6 177.12" xmlns="http://www.w3.org/2000/svg" version="1.1"><title id="component-pose-plot-title">Effect of joint pose refinement on held-out PSNR</title><desc id="component-pose-plot-desc">The six initial rotation errors in degrees and PSNR gains in dB are 0.052 and −0.74, 0.059 and −0.63, 0.075 and −0.01, 0.117 and +1.23, 0.207 and +3.15, and 0.497 and +5.87.</desc>
+ 
+ <defs>
+  
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 177.12 
+L 381.6 177.12 
+L 381.6 0 
+L 0 0 
+L 0 177.12 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 51.516 132.84 
+L 372.06 132.84 
+L 372.06 12.3984 
+L 51.516 12.3984 
+L 51.516 132.84 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #444d56" x="62.287661" y="144.438438" transform="rotate(-0 62.287661 144.438438)">0.05°</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #444d56" x="151.831949" y="144.438438" transform="rotate(-0 151.831949 144.438438)">0.10°</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #444d56" x="241.376236" y="144.438438" transform="rotate(-0 241.376236 144.438438)">0.20°</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #444d56" x="359.747345" y="144.438438" transform="rotate(-0 359.747345 144.438438)">0.50°</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #323740" x="211.788" y="159.116563" transform="rotate(-0 211.788 159.116563)">Initial rotation error (log scale)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 51.516 113.020496 
+L 372.06 113.020496 
+" clip-path="url(#p7fe728b927)" style="fill: none; stroke: #e1e5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #444d56" x="47.516" y="116.819715" transform="rotate(-0 47.516 116.819715)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 51.516 82.528952 
+L 372.06 82.528952 
+" clip-path="url(#p7fe728b927)" style="fill: none; stroke: #e1e5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #444d56" x="47.516" y="86.328171" transform="rotate(-0 47.516 86.328171)">+2</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 51.516 52.037408 
+L 372.06 52.037408 
+" clip-path="url(#p7fe728b927)" style="fill: none; stroke: #e1e5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #444d56" x="47.516" y="55.836626" transform="rotate(-0 47.516 55.836626)">+4</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <path d="M 51.516 21.545863 
+L 372.06 21.545863 
+" clip-path="url(#p7fe728b927)" style="fill: none; stroke: #e1e5e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #444d56" x="47.516" y="25.345082" transform="rotate(-0 47.516 25.345082)">+6</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #323740" x="26.694125" y="72.6192" transform="rotate(-90 26.694125 72.6192)">PSNR gain (dB)</text>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 51.516 113.020496 
+L 372.06 113.020496 
+" clip-path="url(#p7fe728b927)" style="fill: none; stroke: #9099a2; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 51.516 132.84 
+L 372.06 132.84 
+" style="fill: none; stroke: #a6afb5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 67.354393 124.302368 
+L 83.669661 122.625333 
+L 114.667712 113.172954 
+L 172.114494 94.268196 
+L 245.820388 64.996314 
+L 358.9699 23.527814 
+" style="fill: none; stroke: #346a9a; stroke-width: 1.8; stroke-linecap: square"/>
+    <defs>
+     <path id="m2e61c96703" d="M 0 2.4 
+C 0.636487 2.4 1.246992 2.147121 1.697056 1.697056 
+C 2.147121 1.246992 2.4 0.636487 2.4 0 
+C 2.4 -0.636487 2.147121 -1.246992 1.697056 -1.697056 
+C 1.246992 -2.147121 0.636487 -2.4 0 -2.4 
+C -0.636487 -2.4 -1.246992 -2.147121 -1.697056 -1.697056 
+C -2.147121 -1.246992 -2.4 -0.636487 -2.4 0 
+C -2.4 0.636487 -2.147121 1.246992 -1.697056 1.697056 
+C -1.246992 2.147121 -0.636487 2.4 0 2.4 
+z
+" style="stroke: #346a9a"/>
+    </defs>
+    <g>
+     <use xlink:href="#m2e61c96703" x="67.354393" y="124.302368" style="fill: #346a9a; stroke: #346a9a"/>
+     <use xlink:href="#m2e61c96703" x="83.669661" y="122.625333" style="fill: #346a9a; stroke: #346a9a"/>
+     <use xlink:href="#m2e61c96703" x="114.667712" y="113.172954" style="fill: #346a9a; stroke: #346a9a"/>
+     <use xlink:href="#m2e61c96703" x="172.114494" y="94.268196" style="fill: #346a9a; stroke: #346a9a"/>
+     <use xlink:href="#m2e61c96703" x="245.820388" y="64.996314" style="fill: #346a9a; stroke: #346a9a"/>
+     <use xlink:href="#m2e61c96703" x="358.9699" y="23.527814" style="fill: #346a9a; stroke: #346a9a"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7fe728b927">
+   <rect x="51.516" y="12.3984" width="320.544" height="120.4416"/>
+  </clipPath>
+ </defs>
+</svg>
+
+      <figcaption>Joint pose optimization versus fixed cameras after 7,000 steps. Each point is the mean over the same six scenes.</figcaption>
+    </figure>
+  </article>
+
+  <article class="component-row" aria-labelledby="analysis-occlusions">
+    <div class="component-copy">
+      <h3 id="analysis-occlusions">Temporary occlusions</h3>
+      <p>On six scenes selected for this analysis, RobustSplat leads standard 3DGS by 1.64 dB on average with the same recovered masks. Expanding the masks to cover suspected missed occluders narrows that gap by only 0.31 dB. With the original masks and points held fixed, 3DGS-MCMC reduces the gap to 0.52 dB. On Yoda it removes near-camera floaters. On MilkCookie, a per-view color adjustment gains 2.74 dB.</p>
+    </div>
+    <figure class="component-evidence">
+      <div class="component-images">
+        <div><img src="assets/yoda-before.jpg" width="480" height="480" alt="Floating Gaussians create a haze over the tabletop animals." loading="lazy"><span>Standard 3DGS · 14.30 dB</span></div>
+        <div><img src="assets/yoda-after.jpg" width="480" height="480" alt="With 3DGS-MCMC, the animals are clearly visible on the same tabletop." loading="lazy"><span>3DGS-MCMC · 36.48 dB</span></div>
+      </div>
+      <figcaption>One held-out view of Yoda. Both runs use the same recovered masks and initial point cloud.</figcaption>
+    </figure>
+  </article>
+
+  <article class="component-row" aria-labelledby="analysis-exposure">
+    <div class="component-copy">
+      <h3 id="analysis-exposure">Poor exposure</h3>
+      <p>A learnable target is a reference image updated alongside the Gaussians during training. Compared with a fixed target, it raises PSNR by 13.84 dB on severely darkened inputs but lowers it by 7.53 dB after exposure is restored. Early in training, the photometric loss pulls the target toward a blurry rendering and washes out detail. Updating the target with only the brightness prior preserves most of its contrast.</p>
+    </div>
+    <figure class="component-evidence">
+      <div class="component-images">
+        <div><img src="assets/bike-target.jpg" width="500" height="375" alt="Washed-out learned target in which the bicycle has nearly vanished." loading="lazy"><span>Full target update · 14%</span></div>
+        <div><img src="assets/bike-prior.jpg" width="500" height="375" alt="Learned target showing the bicycle wheels and frame in high contrast." loading="lazy"><span>Brightness prior only · 92%</span></div>
+      </div>
+      <figcaption>Learned targets on LOM Bike at 10,000 steps. Percentages give the retained target contrast relative to the restored input, measured over eight training views.</figcaption>
+    </figure>
+  </article>
+</section>
+  </div>
+  <section id="cite" class="section reading cite">
+    <h2>BibTeX</h2>
+    <pre><code>@misc{meng2026rethinking3dgs,
+  title  = {Rethinking {3DGS} for Degraded Inputs in the Era of Foundation Models},
+  author = {Meng, Xingyu and Yu, Fei and Liu, Minyi and Zhao, Haisen and Zeng, Qiong and Chen, Wenzheng},
+  year   = {2026},
+  note   = {Preprint}
+}</code></pre>
+    <div class="citation-tools"><a href="assets/citation.bib" download>Download .bib</a><button id="copy-citation" type="button" hidden>Copy BibTeX</button><span id="copy-status" role="status"></span></div>
+  </section>
+</main>
+</body>
+</html>
